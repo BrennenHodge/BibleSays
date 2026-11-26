@@ -4,7 +4,7 @@
  * Requires UNSPLASH_ACCESS_KEY in .env. Prints candidates as JSON so an editor
  * can choose one per card and record it in content/cards.json.
  *
- * Usage: node scripts/find-images.mjs "mountain sunrise person" ["another query" ...]
+ * Usage: node scripts/find-images.mjs [--per-page 20] "mountain sunrise person" ["another query" ...]
  */
 import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -24,11 +24,17 @@ if (!key) {
   process.exit(1);
 }
 
-const queries = process.argv.slice(2);
+// Each query is one API request (the demo key allows 50 an hour), so ask for more results per query
+// rather than running more queries: --per-page 20 (max 30).
+const args = process.argv.slice(2);
+const perPageAt = args.indexOf('--per-page');
+const perPage = perPageAt >= 0 ? Math.min(30, Number(args.splice(perPageAt, 2)[1]) || 8) : 8;
+const queries = args;
 const out = {};
 for (const q of queries) {
-  const url = `https://api.unsplash.com/search/photos?query=${encodeURIComponent(q)}&orientation=portrait&per_page=8&content_filter=high`;
+  const url = `https://api.unsplash.com/search/photos?query=${encodeURIComponent(q)}&orientation=portrait&per_page=${perPage}&content_filter=high`;
   const res = await fetch(url, { headers: { Authorization: `Client-ID ${key}`, 'Accept-Version': 'v1' } });
+  console.error(`"${q}": ${res.status}, ${res.headers.get('x-ratelimit-remaining') ?? '?'} requests left this hour`);
   if (!res.ok) {
     out[q] = { error: res.status };
     continue;

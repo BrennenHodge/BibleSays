@@ -4,7 +4,7 @@
 
 A mobile-first, vertically swiped feed of real-life questions answered through Scripture. Built with **Expo SDK 58, React Native 0.88, Expo Router, and TypeScript** — one codebase for web, iOS, and Android.
 
-> **Status: Phase 1 prototype.** The visual experience and core flows are complete with 42 published cards across 10 categories and 20 topics. Scripture text is verified; theological review of the explanations is still **pending** (see [Before launch](#before-launch)).
+> **Status: Phase 1 prototype.** The visual experience and core flows are complete with 95 published cards across 11 categories and 41 primary topics, including **Too Afraid to Ask** (porn, masturbation, sex, nudes, LGBTQ, abortion, abuse, weed, nicotine, drinking, pills, drugs, steroids, gambling, self-harm, suicide, eating disorders, intrusive thoughts, occult, tattoos, cussing). Scripture text is verified; theological review of the explanations is still **pending** (see [Before launch](#before-launch)).
 >
 > **Live preview:** https://biblesays.brennen-d06.workers.dev
 
@@ -29,6 +29,7 @@ npm run content:check
 ## Deploy and test builds
 
 - **Web (Cloudflare Workers static assets):** `npm run deploy` exports the web build to `dist/` and runs `wrangler deploy` (config in `wrangler.jsonc`). Unknown paths serve `index.html`, so deep links like `/card/<slug>` and `/topic/<id>` work.
+- **Installable web app (PWA):** `npm run build:web` runs `scripts/pwa.mjs` after the Expo export. It adds a prefetch link for every screen's JS chunk, then runs the shared `modern-website` `pwa.py` (found in `~/.claude/skills/modern-website/scripts/`; set `PWA_PY` to override) to write the manifest, an offline service worker, `_headers`, and the head tags. Pages load network-first, so readers always get the latest deploy, and the whole app (every card and its verified text) still opens offline. Unsplash photos need a connection. Icons in `public/icons` and the favicon come from `python scripts/make-app-mark.py`; rerun it if the app is renamed. Profile (and the desktop side panel) show **Install Selah** only when the browser can install. The button is hidden on iOS Safari, where readers use Share → Add to Home Screen, and inside the installed app.
 - **Android test APK (EAS Build):** `npx eas-cli@latest build -p android --profile preview`. The `preview` profile in `eas.json` produces an installable APK; the build page links the download. Project: `@brennenhodge/bible-discovery`, package `com.dbvantage.biblesays`.
 - On Windows PowerShell, if `npx` is blocked by the script execution policy, use `npx.cmd`.
 
@@ -40,7 +41,7 @@ npm run content:check
 | Discover | `/` | Full-screen vertical cards, editorial order + interest boost + topic diversity, calm end page. |
 | Topic feed | `/topic/[id]` | Landing cover (description, subtopic filters, related tags) then a vertical feed. Works for every hashtag. |
 | Card | `/card/[slug]` | Deep link / saved / search target, followed by related cards. `?preview=1` shows unpublished cards. |
-| Explore | `/explore` | "What does the Bible say about…?" search, featured #Anxiety collection, category tiles, popular questions, all hashtags. |
+| Explore | `/explore` | "What does the Bible say about…?" search, featured #Anxiety collection, Too Afraid to Ask first among the category tiles, popular questions, all hashtags. |
 | Saved | `/saved` | Bookmarked cards, stored on-device. |
 | Profile | `/profile` | Interests, text size, translation, premium preview, privacy controls, photo credits. |
 | Go Deeper | `/deeper/[id]` | Card context, background notes, full-passage link, suggested prompts, free-text input, paywall. Clearly labeled **Prototype**. |
@@ -48,7 +49,7 @@ npm run content:check
 
 **Card layout (exact order):** primary hashtag → question → thin divider → Scripture with reference and translation → one explanation → 2–4 related hashtags → Save · Share · Go Deeper. No section labels. On small screens the explanation clamps with "Read more" instead of being cut off.
 
-**Go Deeper safety:** crisis and abuse disclosures get a safety-first response (988 and the DV hotline) **even without premium**. Sensitive cards show a standing care note that never frames prayer as a replacement for professional care. Study responses visibly separate *Scripture* from *Interpretation* and *Application*. The prototype provider only composes reviewed card content and verified Scripture; it never generates Bible text.
+**Go Deeper safety:** crisis, sextortion, and abuse disclosures (including slang like “kms” or “unalive”) get a safety-first response **even without premium**: 988 for crisis; don’t pay, save the messages, report to CyberTipline, Take It Down (under 18) or StopNCII (adults) for sextortion; the DV hotline and RAINN for abuse. Sensitive cards show a standing care note (mental health, abuse, sexual abuse, health, grief, addiction, drugs, exploitation, crisis, eating, pregnancy) that never frames prayer as a replacement for professional care. The notes list 988 and Crisis Text Line (741741), RAINN (1-800-656-4673) and Childhelp (1-800-422-4453), ANAD (1-888-375-7767), the National Maternal Mental Health Hotline (1-833-TLC-MAMA), SAMHSA (1-800-662-4357) with naloxone guidance, 1-800-QUIT-NOW, and 1-800-MY-RESET. Suicide and self-harm cards follow safe-messaging guidance: no methods, and 988 appears in the card text itself. Study responses visibly separate *Scripture* from *Interpretation* and *Application*. The prototype provider only composes reviewed card content and verified Scripture; it never generates Bible text.
 
 ## Project structure
 
@@ -65,7 +66,7 @@ scripts/
   import-cards.mjs       Import a batch of drafted cards and their Unsplash picks
   content-sync.mjs       Validate references, quote integrity, taxonomy, images; stamp editorial defaults
   lib/                   Scripture providers (bolls.life for NKJV, bible-api.com for KJV/WEB)
-  find-images.mjs        Search Unsplash (official API) for portrait candidates
+  find-images.mjs        Search Unsplash (official API) for portrait candidates (--per-page up to 30; each query is one of 50 requests/hour)
   sync-images.mjs        Build content/images.json from picks; --register pings Unsplash download endpoints for new picks
 src/
   app/                   Expo Router screens
@@ -98,9 +99,10 @@ Only `published` cards appear in public surfaces.
 
 ## Before launch
 
-- [ ] Theological/editorial review of every explanation and study note. All are marked `theologicalReview: "pending"`.
+- [ ] Theological/editorial review of every explanation and study note. All are marked `theologicalReview: "pending"`. Prioritize the Too Afraid to Ask cards: the LGBTQ, abortion, and transgender cards state historic teaching and note where churches differ, and masturbation, drinking, medical marijuana, tattoos, and psychiatric medication are areas where Christians differ. Have a clinician or crisis-line professional review the suicide, self-harm, eating-disorder, abuse, and drug cards.
+- [ ] Store age ratings that reflect mature/suggestive themes, sexual content references, self-harm and suicide topics, and alcohol, tobacco, and drug references (App Store questionnaire, Google Play IARC).
 - [ ] Written confirmation of NKJV digital/app use from Thomas Nelson, and a licensed NKJV provider for production.
-- [ ] Final app name. "Selah" is a placeholder in `config/app.ts` / `app.json`.
+- [ ] Final app name. "Selah" is a placeholder in `config/app.ts` / `app.json`, the offline page (`public/offline/index.html`), and the "S" app mark (`scripts/make-app-mark.py`). The native iOS/Android icons are still Expo's defaults.
 - [ ] Validate on real iOS and Android devices (`npm start` → Expo Go, or an EAS development build).
 - [ ] Share-as-image (e.g. `react-native-view-shot`). Sharing currently sends text plus a deep link.
 

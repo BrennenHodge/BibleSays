@@ -20,7 +20,7 @@ import { IconButton } from '@/components/IconButton';
 import { appConfig } from '@/config/app';
 import { getCard, hashtag, scriptureReference, scriptureText } from '@/content/repository';
 import { prototypeStudyProvider } from '@/services/study/prototype';
-import { abuseMessage, careNote, crisisMessage, detectRisk } from '@/services/study/safety';
+import { careNote, detectRisk, riskMessage } from '@/services/study/safety';
 import { STUDY_PROMPTS, type StudyBlock, type StudyMessage, type StudyPromptId } from '@/services/study/types';
 import { usePrefs, useTranslation } from '@/state/prefs';
 import { readJSON, writeJSON } from '@/state/storage';
@@ -85,7 +85,7 @@ export default function GoDeeperScreen() {
     setTimeout(() => scrollRef.current?.scrollToEnd({ animated: true }), 50);
 
     const blocks: StudyBlock[] = risk
-      ? [{ type: 'care', text: risk === 'crisis' ? crisisMessage() : abuseMessage() }]
+      ? [{ type: 'care', text: riskMessage(risk) }]
       : await prototypeStudyProvider.respond(card, { promptId, text: trimmed, translation }, withUser);
 
     const next = [...withUser, { id: uid(), role: 'assistant' as const, blocks }];

@@ -71,6 +71,14 @@ export function hashtag(topicId: string): string {
   return `#${topic?.label ?? topicId}`;
 }
 
+/**
+ * hashtag() for large display text: adds zero-width break points between words so long tags
+ * (#IntrusiveThoughts) wrap at a word boundary instead of truncating or breaking mid-word.
+ */
+export function wrappableHashtag(topicId: string): string {
+  return hashtag(topicId).replace(/([a-z])([A-Z])/g, '$1​$2');
+}
+
 export function cardsForTopic(topicId: string, subtopic?: string): Card[] {
   return publishedCards
     .filter((c) => c.primaryTopic === topicId || c.tags.includes(topicId))

@@ -17,6 +17,7 @@ import {
   popularQuestions,
   topicCardCount,
   topicCoverImage,
+  wrappableHashtag,
 } from '@/content/repository';
 import { search } from '@/content/search';
 import type { Topic } from '@/content/types';
@@ -109,7 +110,7 @@ export default function ExploreScreen() {
                 </Pressable>
                 <View style={[styles.chips, { marginTop: space.xl }]}>
                   {getAllTopics()
-                    .filter((t) => t.kind === 'primary')
+                    .filter((t) => t.kind === 'primary' && topicCardCount(t.id) > 0)
                     .map((t) => (
                       <TagChip key={t.id} topic={t} onPress={() => openTopic(t.id)} />
                     ))}
@@ -130,7 +131,8 @@ export default function ExploreScreen() {
             <FeaturedTopic onOpen={openTopic} />
 
             {getCategories().map((cat) => {
-              const topics = getTopicsInCategory(cat.id).filter((t) => t.id !== 'anxiety');
+              // A topic only gets a tile once it has published cards, so new topics never show "0 questions".
+              const topics = getTopicsInCategory(cat.id).filter((t) => t.id !== 'anxiety' && topicCardCount(t.id) > 0);
               if (!topics.length) return null;
               return (
                 <View key={cat.id} style={styles.section}>
@@ -221,8 +223,8 @@ function TopicTile({ topic, onPress }: { topic: Topic; onPress: () => void }) {
       ) : null}
       <LinearGradient colors={['rgba(11,18,15,0.1)', 'rgba(11,18,15,0.88)']} style={StyleSheet.absoluteFill} />
       <View style={styles.tileText}>
-        <Text style={styles.tileTag} numberOfLines={1}>
-          {hashtag(topic.id)}
+        <Text style={styles.tileTag} numberOfLines={2}>
+          {wrappableHashtag(topic.id)}
         </Text>
         <Text style={styles.tileCount}>
           {count} {count === 1 ? 'question' : 'questions'}

@@ -2,11 +2,12 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { usePathname, useRouter } from 'expo-router';
-import type { ComponentProps, ReactNode } from 'react';
+import { useState, type ComponentProps, type ReactNode } from 'react';
 import { Platform, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 
 import { appConfig } from '@/config/app';
 import { getImage, getPrimaryTopics, hashtag, imageUrl } from '@/content/repository';
+import { promptInstall, useCanInstall } from '@/services/installPrompt';
 import { colors, fonts, phoneFrame, radius, space } from '@/theme/tokens';
 
 /**
@@ -61,6 +62,16 @@ const NAV: { label: string; href: string; icon: IconName; match: (p: string) => 
 function LeftPanel({ height }: { height: number }) {
   const router = useRouter();
   const pathname = usePathname();
+  const canInstall = useCanInstall();
+  // DesktopShell sits outside ToastProvider, so an install failure is shown inline under the button.
+  const [installFailed, setInstallFailed] = useState(false);
+  const install = () => {
+    setInstallFailed(false);
+    promptInstall().catch((err) => {
+      console.error(err);
+      setInstallFailed(true);
+    });
+  };
   return (
     <View style={[styles.panel, styles.leftPanel, { height }]}>
       <Text style={styles.brand}>{appConfig.appName}</Text>
@@ -90,6 +101,20 @@ function LeftPanel({ height }: { height: number }) {
           Scroll, swipe, or use ↑ ↓ to move between cards.
         </Text>
       </View>
+      {canInstall ? (
+        <Pressable
+          onPress={install}
+          accessibilityRole="button"
+          style={({ hovered }: { pressed: boolean; hovered?: boolean }) => [styles.install, hovered && styles.installHover]}>
+          <Ionicons name="download-outline" size={17} color={colors.sage} />
+          <Text style={styles.installText}>Install the app</Text>
+        </Pressable>
+      ) : null}
+      {installFailed ? (
+        <Text style={styles.installError} accessibilityLiveRegion="polite">
+          Couldn’t open the install dialog. Use your browser’s menu to install.
+        </Text>
+      ) : null}
     </View>
   );
 }
@@ -160,6 +185,21 @@ const styles = StyleSheet.create({
   navText: { color: colors.creamFaint, fontFamily: fonts.bodyMedium, fontSize: 15 },
   hint: { marginTop: 40, paddingTop: space.lg, borderTopWidth: 1, borderTopColor: colors.hairline },
   hintText: { color: colors.creamFaint, fontFamily: fonts.body, fontSize: 13, lineHeight: 19 },
+  install: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    alignSelf: 'flex-start',
+    marginTop: space.lg,
+    paddingVertical: 10,
+    paddingHorizontal: 16,
+    borderRadius: radius.pill,
+    borderWidth: 1,
+    borderColor: 'rgba(168,195,160,0.35)',
+  },
+  installHover: { backgroundColor: 'rgba(168,195,160,0.12)' },
+  installText: { color: colors.sage, fontFamily: fonts.bodyMedium, fontSize: 14 },
+  installError: { color: colors.creamFaint, fontFamily: fonts.body, fontSize: 12.5, lineHeight: 18, marginTop: space.sm },
   rightContent: { paddingVertical: 40, justifyContent: 'center', flexGrow: 1 },
   panelTitle: {
     color: colors.creamFaint,

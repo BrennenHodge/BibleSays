@@ -324,6 +324,279 @@
     ]
   },
   {
+    "id": "porn",
+    "label": "Porn",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Watching it, trying to quit it, and what it does to love.",
+    "order": 21,
+    "related": [
+      "lust",
+      "freedom",
+      "shame"
+    ]
+  },
+  {
+    "id": "masturbation",
+    "label": "Masturbation",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "The question almost nobody asks out loud, answered honestly.",
+    "order": 22,
+    "related": [
+      "lust",
+      "self-control",
+      "shame"
+    ]
+  },
+  {
+    "id": "sex",
+    "label": "Sex",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Sex before marriage, hookups, how far is too far, and what to do now.",
+    "order": 23,
+    "related": [
+      "sexuality",
+      "dating",
+      "marriage"
+    ]
+  },
+  {
+    "id": "nudes",
+    "label": "Nudes",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Sending pics, getting pressured, and what to do if someone threatens to share them.",
+    "order": 24,
+    "related": [
+      "sexuality",
+      "body",
+      "worth"
+    ]
+  },
+  {
+    "id": "weed",
+    "label": "Weed",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Getting high, legal weed, edibles, and when it starts running your life.",
+    "order": 28,
+    "related": [
+      "habits",
+      "freedom",
+      "addiction"
+    ]
+  },
+  {
+    "id": "nicotine",
+    "label": "Nicotine",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Vapes, cigarettes, dip, pouches, and trying to quit.",
+    "order": 29,
+    "related": [
+      "habits",
+      "body",
+      "addiction"
+    ]
+  },
+  {
+    "id": "drinking",
+    "label": "Drinking",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Having a drink, getting drunk, and partying every weekend.",
+    "order": 30,
+    "related": [
+      "self-control",
+      "freedom",
+      "addiction"
+    ]
+  },
+  {
+    "id": "steroids",
+    "label": "Steroids",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Gear, the gym, and the pressure to look a certain way.",
+    "order": 33,
+    "related": [
+      "body",
+      "identity",
+      "worth"
+    ]
+  },
+  {
+    "id": "gambling",
+    "label": "Gambling",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Sports betting, casino apps, and chasing your losses.",
+    "order": 34,
+    "related": [
+      "money",
+      "addiction",
+      "contentment"
+    ]
+  },
+  {
+    "id": "cussing",
+    "label": "Cussing",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Swearing, saying “OMG,” and whether your words matter to God.",
+    "order": 41,
+    "related": [
+      "self-control",
+      "wisdom",
+      "anger"
+    ]
+  },
+  {
+    "id": "lgbtq",
+    "label": "LGBTQ",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Same-sex attraction, being gay, gender identity, and a friend coming out.",
+    "order": 25,
+    "related": [
+      "sexuality",
+      "identity",
+      "belonging"
+    ]
+  },
+  {
+    "id": "abortion",
+    "label": "Abortion",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Is it wrong, can God forgive it, and what to do if you’re pregnant and scared.",
+    "order": 26,
+    "related": [
+      "grace",
+      "shame",
+      "fear"
+    ]
+  },
+  {
+    "id": "abuse",
+    "label": "Abuse",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Sexual abuse, assault, and the lie that it was your fault.",
+    "order": 27,
+    "related": [
+      "shame",
+      "worth",
+      "healing"
+    ]
+  },
+  {
+    "id": "pills",
+    "label": "Pills",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Adderall, Xanax, painkillers, and the meds your doctor prescribes.",
+    "order": 31,
+    "related": [
+      "medication",
+      "addiction",
+      "anxiety"
+    ]
+  },
+  {
+    "id": "drugs",
+    "label": "Drugs",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Shrooms, coke, molly, gas-station highs, and what’s really in them.",
+    "order": 32,
+    "related": [
+      "addiction",
+      "freedom",
+      "wisdom"
+    ]
+  },
+  {
+    "id": "self-harm",
+    "label": "SelfHarm",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Cutting, hurting yourself on purpose, and how to stop.",
+    "order": 35,
+    "related": [
+      "worth",
+      "healing",
+      "hope"
+    ]
+  },
+  {
+    "id": "suicide",
+    "label": "Suicide",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Thoughts of ending it, and losing someone to suicide.",
+    "order": 36,
+    "related": [
+      "hope",
+      "grief",
+      "struggle"
+    ]
+  },
+  {
+    "id": "eating-disorders",
+    "label": "EatingDisorders",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Starving, purging, bingeing, and hating your body.",
+    "order": 37,
+    "related": [
+      "body",
+      "worth",
+      "shame"
+    ]
+  },
+  {
+    "id": "intrusive-thoughts",
+    "label": "IntrusiveThoughts",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Thoughts you don’t want, and the fear you’ve committed the unforgivable sin.",
+    "order": 38,
+    "related": [
+      "fear",
+      "overthinking",
+      "grace"
+    ]
+  },
+  {
+    "id": "occult",
+    "label": "Occult",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Horoscopes, tarot, manifesting, Ouija boards, and spells.",
+    "order": 39,
+    "related": [
+      "guidance",
+      "trust",
+      "fear"
+    ]
+  },
+  {
+    "id": "tattoos",
+    "label": "Tattoos",
+    "kind": "primary",
+    "categoryId": "too-afraid-to-ask",
+    "description": "Ink, piercings, and what Leviticus actually says.",
+    "order": 40,
+    "related": [
+      "body",
+      "freedom",
+      "wisdom"
+    ]
+  },
+  {
     "id": "fear",
     "label": "fear",
     "kind": "tag",
@@ -630,5 +903,54 @@
     "kind": "tag",
     "categoryId": "identity",
     "description": "Freedom from the weight of what you've done."
+  },
+  {
+    "id": "lust",
+    "label": "lust",
+    "kind": "tag",
+    "categoryId": "love-sexuality",
+    "description": "What the Bible says about desire that takes over."
+  },
+  {
+    "id": "addiction",
+    "label": "addiction",
+    "kind": "tag",
+    "categoryId": "modern-choices",
+    "description": "When something has a hold on you, and the way out."
+  },
+  {
+    "id": "body",
+    "label": "body",
+    "kind": "tag",
+    "categoryId": "identity",
+    "description": "Your body, how you see it, and how God sees it."
+  },
+  {
+    "id": "gender",
+    "label": "gender",
+    "kind": "tag",
+    "categoryId": "identity",
+    "description": "Gender, your body, and how God made you."
+  },
+  {
+    "id": "pregnancy",
+    "label": "pregnancy",
+    "kind": "tag",
+    "categoryId": "family",
+    "description": "Pregnancy, planned or not, and the people it affects."
+  },
+  {
+    "id": "medication",
+    "label": "medication",
+    "kind": "tag",
+    "categoryId": "modern-choices",
+    "description": "Prescriptions, mental-health meds, and using medicine wisely."
+  },
+  {
+    "id": "trauma",
+    "label": "trauma",
+    "kind": "tag",
+    "categoryId": "hard-seasons",
+    "description": "When something terrible happened to you, and healing after."
   }
 ]

@@ -7,6 +7,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useToast } from '@/components/Toast';
 import { appConfig, availableTranslations } from '@/config/app';
 import { getAllImages, getPrimaryTopics, resolveTranslation } from '@/content/repository';
+import { promptInstall, useCanInstall } from '@/services/installPrompt';
 import { usePrefs, type TextSize } from '@/state/prefs';
 import { useSaved } from '@/state/saved';
 import { writeJSON } from '@/state/storage';
@@ -24,6 +25,16 @@ export default function ProfileScreen() {
   const toast = useToast();
   const { prefs, update, reset } = usePrefs();
   const { saved, remove } = useSaved();
+  const canInstall = useCanInstall();
+
+  const install = async () => {
+    try {
+      if ((await promptInstall()) === 'accepted') toast(`${appConfig.appName} is installed`);
+    } catch (err) {
+      console.error(err);
+      toast('Couldn’t open the install dialog. Try your browser’s menu.');
+    }
+  };
 
   const toggleInterest = (id: string) =>
     update({
@@ -42,6 +53,16 @@ export default function ProfileScreen() {
         Profile
       </Text>
       <Text style={styles.sub}>Browsing as a guest. No account needed to read, save, or share.</Text>
+
+      {canInstall ? (
+        <Section title="Get the app">
+          <Text style={styles.optionNote}>
+            Install {appConfig.appName} on this device. It opens from your home screen, and cards still open when
+            you’re offline.
+          </Text>
+          <Row icon="download-outline" label={`Install ${appConfig.appName}`} onPress={install} />
+        </Section>
+      ) : null}
 
       <Section title="Your interests" note="Shapes the order of your Discover feed.">
         <View style={styles.chips}>
@@ -181,7 +202,7 @@ function Section({ title, note, children }: { title: string; note?: string; chil
   );
 }
 
-function Row({ icon, label, onPress }: { icon: 'trash-outline' | 'chatbubbles-outline' | 'construct-outline' | 'refresh-outline'; label: string; onPress: () => void }) {
+function Row({ icon, label, onPress }: { icon: 'trash-outline' | 'chatbubbles-outline' | 'construct-outline' | 'refresh-outline' | 'download-outline'; label: string; onPress: () => void }) {
   return (
     <Pressable onPress={onPress} style={styles.row} accessibilityRole="button">
       <Ionicons name={icon} size={18} color={colors.sage} />

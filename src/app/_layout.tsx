@@ -14,8 +14,11 @@ import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
+// Imported here (not only where the button is) so it catches the browser's install event early.
+import '@/services/installPrompt';
 import { DesktopShell } from '@/components/DesktopShell';
 import { ToastProvider } from '@/components/Toast';
+import { useReloadOnUpdate } from '@/services/webUpdates';
 import { PrefsProvider, usePrefs } from '@/state/prefs';
 import { SavedProvider } from '@/state/saved';
 import { colors } from '@/theme/tokens';
@@ -54,6 +57,7 @@ export default function RootLayout() {
 function Gate({ ready }: { ready: boolean }) {
   const { ready: prefsReady } = usePrefs();
   const allReady = ready && prefsReady;
+  useReloadOnUpdate();
 
   useEffect(() => {
     if (allReady) SplashScreen.hideAsync().catch(() => {});

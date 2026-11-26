@@ -15,6 +15,7 @@ import {
   getTopic,
   hashtag,
   topicCoverImage,
+  wrappableHashtag,
 } from '@/content/repository';
 import { colors, fonts, radius, space } from '@/theme/tokens';
 
@@ -36,12 +37,12 @@ export default function TopicScreen() {
         ) : null}
         <LinearGradient
           colors={['rgba(11,18,15,0.25)', 'rgba(11,18,15,0.55)', colors.night]}
-          locations={[0, 0.45, 0.78]}
+          locations={[0, 0.45, 0.7]}
           style={StyleSheet.absoluteFill}
         />
         <View style={[styles.coverContent, { paddingBottom: insets.bottom + 40 }]}>
-          <Text style={styles.coverTag} accessibilityRole="header">
-            {hashtag(id)}
+          <Text style={styles.coverTag} accessibilityRole="header" accessibilityLabel={hashtag(id)}>
+            {wrappableHashtag(id)}
           </Text>
           <Text style={styles.coverDesc}>{topic?.description}</Text>
           <Text style={styles.count}>

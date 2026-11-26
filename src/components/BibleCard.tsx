@@ -171,7 +171,7 @@ function BibleCardBase({
           {card.explanation}
         </Text>
         {clamped ? (
-          <Pressable onPress={() => setExpanded(true)} accessibilityRole="button" hitSlop={8}>
+          <Pressable onPress={() => setExpanded(true)} accessibilityRole="button" hitSlop={8} style={styles.readMoreHit}>
             <Text style={styles.readMore}>Read more</Text>
           </Pressable>
         ) : null}
@@ -291,11 +291,13 @@ const styles = StyleSheet.create({
     fontFamily: fonts.body,
     marginTop: 18,
   },
+  // hitSlop is ignored on web, so the padding gives "Read more" a ~42px tap target;
+  // the negative margins keep it in the same visual spot.
+  readMoreHit: { alignSelf: 'flex-start', paddingVertical: 10, marginTop: -4, marginBottom: -10 },
   readMore: {
     color: colors.sage,
     fontFamily: fonts.bodySemi,
     fontSize: 13.5,
-    marginTop: 6,
   },
   tags: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: 18 },
   tag: {

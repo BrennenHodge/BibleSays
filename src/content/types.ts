@@ -12,7 +12,18 @@ export type InterpretationClass =
   | 'sensitive-personal';
 
 /** Which supportive care note (if any) to show alongside sensitive content. */
-export type CareKind = 'mental-health' | 'abuse' | 'health' | 'grief';
+export type CareKind =
+  | 'mental-health'
+  | 'abuse'
+  | 'sexual-abuse'
+  | 'health'
+  | 'grief'
+  | 'addiction'
+  | 'drugs'
+  | 'exploitation'
+  | 'crisis'
+  | 'eating'
+  | 'pregnancy';
 
 export interface Category {
   id: string;

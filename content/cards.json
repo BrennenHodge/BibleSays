@@ -598,9 +598,10 @@
     "slug": "is-smoking-weed-a-sin",
     "status": "published",
     "priority": 88,
-    "primaryCategory": "modern-choices",
-    "primaryTopic": "habits",
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "weed",
     "tags": [
+      "weed",
       "habits",
       "freedom",
       "self-control"
@@ -619,15 +620,14 @@
       "weed",
       "marijuana",
       "cannabis",
-      "vaping",
-      "vape",
       "thc",
       "high",
       "drugs",
       "smoking",
       "edibles",
-      "alcohol",
-      "drinking"
+      "weed pen",
+      "dab pen",
+      "getting high"
     ],
     "interpretation": "modern-application",
     "image": {
@@ -2242,12 +2242,12 @@
     "slug": "what-does-the-bible-say-about-sex-before-marriage",
     "status": "published",
     "priority": 78,
-    "primaryCategory": "love-sexuality",
-    "primaryTopic": "sexuality",
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "sex",
     "tags": [
+      "sex",
       "sexuality",
       "marriage",
-      "purity",
       "dating"
     ],
     "question": "What does the Bible say about sex before marriage?",
@@ -2946,6 +2946,3956 @@
       "theologicalReview": "pending",
       "publishedAt": "2026-11-01",
       "updatedAt": "2026-11-01"
+    }
+  },
+  {
+    "id": "porn-really-that-bad",
+    "slug": "is-watching-porn-really-that-bad",
+    "status": "published",
+    "priority": 92,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "porn",
+    "tags": [
+      "porn",
+      "lust",
+      "freedom"
+    ],
+    "question": "Is watching porn really that bad?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Matthew 5:27-28"
+        }
+      ],
+      "fullPassage": "Matthew 5:27-30"
+    },
+    "explanation": "Porn feels harmless: private, free, and nobody seems to get hurt. But Jesus went past the act to the heart: whoever looks at a woman to lust has already “committed adultery with her” in his heart. That applies to anyone, and porn is built for that kind of looking, with real people on the other side of the screen. So yes, it's sin. Jesus wants you free, not ashamed.",
+    "keywords": [
+      "is porn a sin",
+      "is watching porn bad",
+      "looking at porn",
+      "porn",
+      "corn",
+      "pornhub",
+      "onlyfans",
+      "nsfw",
+      "fap",
+      "does god care if i watch porn",
+      "is porn harmless",
+      "is porn a sin for girls"
+    ],
+    "interpretation": "direct-teaching",
+    "image": {
+      "key": "porn-really-that-bad",
+      "alt": "A hand holding a smartphone in a pitch-dark room, the screen's faint blue glow lighting only the fingers."
+    },
+    "relatedCardIds": [
+      "porn-cant-quit",
+      "mast-is-it-sin"
+    ],
+    "study": {
+      "context": "This comes from the Sermon on the Mount, where Jesus takes familiar commandments and pushes them deeper. Here He quotes the command against adultery (Exodus 20:14) and locates the problem in the heart, not only the act. Most interpreters read the eye and hand language that follows as deliberate exaggeration: Jesus isn't telling anyone to injure themselves, but to take drastic, practical action against whatever keeps pulling them in.",
+      "relatedPassages": [
+        {
+          "reference": "Psalm 101:3",
+          "note": "The psalmist decides ahead of time what he will and won't put in front of his eyes, which is a very practical way to fight this."
+        },
+        {
+          "reference": "Romans 13:14",
+          "note": "Paul tells believers to stop planning ahead for what they want to give in to; with porn, that means the apps, the browser, and the phone in bed."
+        }
+      ],
+      "reflection": "What is porn usually giving you in the moment: relief, distraction, comfort, or something else?",
+      "prayer": "Jesus, I don't want to see people the way porn trains me to. Change what I want, not just what I do.",
+      "citations": [
+        "Exodus 20:14",
+        "Matthew 5:29-30"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "porn-cheating",
+    "slug": "does-watching-porn-count-as-cheating",
+    "status": "published",
+    "priority": 80,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "porn",
+    "tags": [
+      "porn",
+      "lust",
+      "marriage",
+      "relationships"
+    ],
+    "question": "Does watching porn count as cheating?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Job 31:1"
+        }
+      ],
+      "fullPassage": "Job 31:1-12"
+    },
+    "explanation": "Plenty of people say it's just a screen, not a real person, so it can't be cheating. Job made a covenant with his eyes, because faithfulness started with where he looked. Jesus called lustful looking adultery in the heart. It isn't a physical affair, but it does break trust. Watching? Come clean and get help. Found it? Your hurt is real, and couples do heal.",
+    "keywords": [
+      "is porn cheating",
+      "does porn count as cheating",
+      "boyfriend watches porn",
+      "girlfriend watches porn",
+      "husband watches porn",
+      "porn in marriage",
+      "caught watching porn",
+      "found porn on his phone",
+      "emotional cheating",
+      "micro-cheating",
+      "onlyfans cheating"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "mental-health",
+    "image": {
+      "key": "porn-cheating",
+      "alt": "Two silver wedding bands resting one above the other on the center vein of a large dark green leaf."
+    },
+    "relatedCardIds": [
+      "rel-healthy",
+      "porn-really-that-bad"
+    ],
+    "study": {
+      "context": "Job 31 is Job's final defense: a string of oaths swearing he hasn't done certain wrongs, and inviting judgment if he has. He starts with his eyes, says his heart hasn't followed where his eyes led (31:7), and later swears he hasn't been lured toward his neighbor's wife (31:9-12). For Job, faithfulness began with what he let his eyes and heart chase, long before anything physical. The book's author and date are unknown.",
+      "relatedPassages": [
+        {
+          "reference": "Matthew 5:28",
+          "note": "Jesus treats lustful looking as adultery “in his heart,” which is why porn is never just a private habit inside a relationship."
+        },
+        {
+          "reference": "Psalm 147:3",
+          "note": "For the partner who feels betrayed, God is described as the one who heals the brokenhearted and binds up their wounds."
+        }
+      ],
+      "reflection": "What would full honesty look like in your relationship this week, even if it's hard?",
+      "prayer": "God, whichever side of this I'm on, bring honesty where there's been hiding and heal what's been broken between us.",
+      "citations": [
+        "Job 31:7",
+        "Job 31:9-12"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "porn-cant-quit",
+    "slug": "i-keep-going-back-to-porn-is-there-any-hope-for-me",
+    "status": "published",
+    "priority": 90,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "porn",
+    "tags": [
+      "porn",
+      "addiction",
+      "grace"
+    ],
+    "question": "I keep going back to porn. Is there any hope for me?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "1 Corinthians 10:13"
+        }
+      ],
+      "fullPassage": "1 Corinthians 10:1-14"
+    },
+    "explanation": "You swear it was the last time, then it's 1am and you're watching again. That doesn't make you hopeless. Paul wrote to people who thought they were too strong to fall, and his promise isn't that temptation vanishes but that “God is faithful” and makes a way out. Often it's practical: tell one person, block it on your phone, see a counselor if it's compulsive. Slip? Start again.",
+    "keywords": [
+      "porn addiction",
+      "can't stop watching porn",
+      "how to stop watching porn",
+      "quit porn",
+      "nofap",
+      "nofap streak",
+      "lost my streak",
+      "porn relapse",
+      "porn every night",
+      "accountability partner",
+      "porn blocker",
+      "compulsive porn use"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "addiction",
+    "image": {
+      "key": "porn-cant-quit",
+      "alt": "A low orange sun sits between two apartment buildings, seen through a dark window opening."
+    },
+    "relatedCardIds": [
+      "porn-really-that-bad",
+      "habits-keep-doing"
+    ],
+    "study": {
+      "context": "Paul is writing to Corinthian believers who felt spiritually secure. He reminds them that Israel, after God led them through the sea, still fell into idolatry, sexual immorality, and grumbling in the wilderness (10:6-10), and warns anyone who thinks they're standing to watch their step (10:12). The promise of verse 13 follows. Verse 14, “flee from idolatry,” meant staying away from pagan sacrificial meals (10:14-22), but the principle carries: escape often means leaving, not just resisting.",
+      "relatedPassages": [
+        {
+          "reference": "James 5:16",
+          "note": "James ties confessing to one another and praying for each other to being healed, which is why telling one trusted person matters so much."
+        },
+        {
+          "reference": "Lamentations 3:22-23",
+          "note": "Written after Jerusalem fell, it insists God's mercies are “new every morning,” including the morning after you slipped again."
+        }
+      ],
+      "reflection": "What time, place or mood usually comes right before you go back to it?",
+      "prayer": "God, I'm tired of this cycle. Show me the way out You promised, and help me take it the next time it's 1am.",
+      "citations": [
+        "1 Corinthians 10:1-2",
+        "1 Corinthians 10:6-10",
+        "1 Corinthians 10:12",
+        "1 Corinthians 10:14-22"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "mast-is-it-sin",
+    "slug": "is-masturbation-a-sin",
+    "status": "published",
+    "priority": 91,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "masturbation",
+    "tags": [
+      "masturbation",
+      "lust",
+      "self-control"
+    ],
+    "question": "Is masturbation a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "1 Thessalonians 4:3-5"
+        }
+      ],
+      "fullPassage": "1 Thessalonians 4:1-8"
+    },
+    "explanation": "Lots of people do it; almost nobody talks about it. The Bible never mentions masturbation. Paul tells the Thessalonians to avoid sexual sin and live their sexual lives with holiness and honor, not driven by lust. Faithful Christians disagree: some say it's always wrong, others say it isn't wrong in itself. Both sides agree lust and porn are wrong and compulsion needs help. God isn't shocked by you.",
+    "keywords": [
+      "is masturbation a sin",
+      "is it a sin to masturbate",
+      "is it a sin for girls to masturbate",
+      "masturbating as a christian",
+      "masturbation",
+      "jerking off",
+      "fap",
+      "nofap",
+      "touching myself",
+      "self-pleasure",
+      "onan",
+      "spilling seed"
+    ],
+    "interpretation": "disputed-interpretation",
+    "image": {
+      "key": "mast-is-it-sin",
+      "alt": "Three black pendant lamps glow over a wooden dining table in a dim apartment, with a sofa in the shadowed foreground."
+    },
+    "relatedCardIds": [
+      "mast-shame",
+      "porn-really-that-bad"
+    ],
+    "study": {
+      "context": "Paul wrote to a young church in Thessalonica, a Greek city, made up largely of people who had “turned to God from idols” (1:9), in a culture that widely tolerated sex outside marriage, especially for men. Scholars debate whether verse 4 means controlling your own body or taking a wife. Genesis 38 is often cited about masturbation, but Onan wasn't masturbating: he withdrew during sex to avoid giving his dead brother's widow an heir, a family duty later written into Deuteronomy 25:5-6.",
+      "relatedPassages": [
+        {
+          "reference": "Philippians 4:8",
+          "note": "Paul tells believers to fill their minds with what is true, pure, and lovely, a fair test for what's going on in your head in the moment."
+        },
+        {
+          "reference": "1 Corinthians 6:12",
+          "note": "In a passage about sex and the body, Paul refuses to be “brought under the power” of anything, a good question for any habit that feels like it's running you."
+        }
+      ],
+      "reflection": "When you masturbate, is it mostly about lust, stress, loneliness, boredom, or just habit?",
+      "prayer": "God, You made my body and my desires. Help me be honest with You about what's really going on, and give me self-control where I need it.",
+      "citations": [
+        "1 Thessalonians 1:9",
+        "Genesis 38:8-10",
+        "Deuteronomy 25:5-6"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "mast-shame",
+    "slug": "why-do-i-feel-so-much-shame-after-i-masturbate",
+    "status": "published",
+    "priority": 79,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "masturbation",
+    "tags": [
+      "masturbation",
+      "shame",
+      "grace"
+    ],
+    "question": "Why do I feel so much shame after I masturbate?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Hebrews 4:15-16"
+        }
+      ],
+      "fullPassage": "Hebrews 4:14-16"
+    },
+    "explanation": "A minute of relief, then the crash. Some may be conviction, God nudging you to change, especially if porn is in the mix. Some may be shame you absorbed from how sex was talked about. Conviction pulls you toward God; shame makes you hide. Hebrews says Jesus was tempted like we are and invites you to come boldly to “the throne of grace.” Don't hide. Talk to Him.",
+    "keywords": [
+      "shame after masturbating",
+      "guilt after masturbation",
+      "feel guilty after fapping",
+      "feel guilty after jerking off",
+      "feel dirty after masturbating",
+      "nofap relapse guilt",
+      "is god disgusted by masturbation",
+      "is god mad at me for masturbating",
+      "shame vs conviction",
+      "can't stop feeling guilty after masturbating"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "mental-health",
+    "image": {
+      "key": "mast-shame",
+      "alt": "Sunlight pours through tall windows onto a grand stone staircase lined with columns and a carved balustrade."
+    },
+    "relatedCardIds": [
+      "mast-is-it-sin",
+      "forgive-myself"
+    ],
+    "study": {
+      "context": "Hebrews reads like a long sermon for weary believers who were close to giving up; no one knows who wrote it. Here it compares Jesus to Israel's high priest, who represented the people before God and entered the inner room of the sanctuary only once a year (9:7). Jesus is a high priest who knows temptation from the inside, so the way to God is open, and the writer urges readers to come boldly, not cautiously.",
+      "relatedPassages": [
+        {
+          "reference": "2 Corinthians 7:10",
+          "note": "Paul contrasts godly sorrow, which leads to real change with no regret, with “the sorrow of the world,” which only leads to death; shame that spirals is the second kind."
+        },
+        {
+          "reference": "Romans 8:1",
+          "note": "Paul says there is no condemnation for those in Christ Jesus, so the voice calling you disgusting isn't God's."
+        }
+      ],
+      "reflection": "Afterward, do you usually run toward God or hide from Him, and why?",
+      "prayer": "Jesus, You know what it's like to be tempted. I'm coming to You instead of hiding. Give me mercy and help right now.",
+      "citations": [
+        "Hebrews 9:7"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "sex-why-wait",
+    "slug": "we-love-each-other-why-should-we-wait-to-have-sex",
+    "status": "published",
+    "priority": 89,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "sex",
+    "tags": [
+      "sex",
+      "dating",
+      "marriage"
+    ],
+    "question": "We love each other. Why should we wait to have sex?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Song of Solomon 2:7"
+        }
+      ],
+      "fullPassage": "Song of Solomon 2:3-7"
+    },
+    "explanation": "You love each other, you might marry anyway, and plenty of people aren't waiting. The Song of Solomon, the Bible's love poem, doesn't blush about desire, yet three times the woman warns her friends not to stir up love before its time. Wanting each other is good. That refrain is about timing; the rest of Scripture puts sex inside marriage, a for-life promise. Talk this week about how you'll wait.",
+    "keywords": [
+      "why wait for sex",
+      "having sex with my girlfriend",
+      "sex with my boyfriend",
+      "is it a sin to have sex with my girlfriend",
+      "we love each other",
+      "is it wrong if we're in love",
+      "if we love each other is it okay",
+      "should we have sex",
+      "we're engaged can we have sex",
+      "why wait if we're getting married",
+      "true love waits",
+      "ready to have sex"
+    ],
+    "interpretation": "direct-teaching",
+    "image": {
+      "key": "sex-why-wait",
+      "alt": "A dark blue bicycle leans against a wooden lookout frame in a grassy field at sunset, with two tiny blurred figures walking far off under a pink sky."
+    },
+    "relatedCardIds": [
+      "sex-before-marriage",
+      "sex-how-far"
+    ],
+    "study": {
+      "context": "The Song of Solomon, also called the Song of Songs, is a collection of love poems between a man and a woman, full of longing and physical attraction. Its title links it to Solomon, though scholars debate who wrote it and when. The woman seems to speak the refrain in 2:7 to the “daughters of Jerusalem,” and it returns in 3:5 and 8:4. The KJV reads it as not waking “my love,” but most modern translations and commentators take it as a warning not to awaken love too soon.",
+      "relatedPassages": [
+        {
+          "reference": "Song of Solomon 8:6-7",
+          "note": "Near the poem's end, the woman asks her beloved to set her “as a seal” on his heart, because love is “strong as death,” a picture of love that wants to belong for good."
+        },
+        {
+          "reference": "1 Corinthians 6:18-20",
+          "note": "Paul says sex is never just physical, because your body belongs to God, and he calls believers to “glorify God in your body.”"
+        }
+      ],
+      "reflection": "What would it look like for the two of you to protect each other, not just want each other?",
+      "prayer": "God, thank You for this love and this desire. Help us want each other's good more than we want each other right now.",
+      "citations": [
+        "Song of Solomon 1:1",
+        "Song of Solomon 3:5",
+        "Song of Solomon 8:4"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "sex-how-far",
+    "slug": "how-far-is-too-far-if-were-not-married",
+    "status": "published",
+    "priority": 84,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "sex",
+    "tags": [
+      "sex",
+      "dating",
+      "self-control"
+    ],
+    "question": "How far is too far if we're not married?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Romans 13:14"
+        }
+      ],
+      "fullPassage": "Romans 13:8-14"
+    },
+    "explanation": "The Bible doesn't draw a line on a body map, so people hunt for loopholes. Paul lists sexual promiscuity and lustful behavior among things to leave behind, then says stop planning ways to feed desires you've decided not to act on. So oral sex and everything-but aren't loopholes; they're sex. Love never uses or harms the other person. Set your line early, together. A no always wins.",
+    "keywords": [
+      "how far is too far",
+      "making out",
+      "is kissing a sin",
+      "physical boundaries in dating",
+      "christian dating boundaries",
+      "is oral sex a sin",
+      "everything but sex",
+      "technically a virgin",
+      "sleeping in the same bed",
+      "touching before marriage",
+      "pressure to have sex",
+      "pressured to go further"
+    ],
+    "interpretation": "modern-application",
+    "image": {
+      "key": "sex-how-far",
+      "alt": "The dark outline of a house with a brick chimney at night, one upstairs window glowing amber and a warm light over the entrance below."
+    },
+    "relatedCardIds": [
+      "sex-why-wait",
+      "sex-before-marriage"
+    ],
+    "study": {
+      "context": "Romans, written around AD 57 to house churches in Rome, turns practical in its later chapters. In 13:8-10 Paul sums up the commandments, including the one against adultery, in one command: love your neighbor, because love does no harm. Then he tells readers to wake up and live like people of the daylight, leaving behind drunkenness, sexual promiscuity, lustful behavior and fighting (13:13). Instead, put on Jesus, and stop making plans that feed what you're trying to resist (13:14).",
+      "relatedPassages": [
+        {
+          "reference": "1 Thessalonians 4:3-4",
+          "note": "Paul calls it “the will of God” that believers stay away from sexual immorality and handle their sexuality with honor, not driven by lust."
+        },
+        {
+          "reference": "2 Timothy 2:22",
+          "note": "Paul tells Timothy to run from youthful lusts and chase what's good alongside people who “call on the Lord out of a pure heart,” so you don't have to hold the line alone."
+        }
+      ],
+      "reflection": "If the goal is honoring each other instead of seeing how close you can get, what would the two of you change?",
+      "prayer": "God, help us want what's best for each other more than what we want right now. Give us the strength to keep the lines we set.",
+      "citations": [
+        "Romans 13:8-10",
+        "Romans 13:13"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "sex-already",
+    "slug": "were-already-sleeping-together-what-now",
+    "status": "published",
+    "priority": 82,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "sex",
+    "tags": [
+      "sex",
+      "grace",
+      "dating"
+    ],
+    "question": "We're already sleeping together. What now?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Romans 2:4"
+        }
+      ],
+      "fullPassage": "Romans 2:1-4"
+    },
+    "explanation": "Once you've crossed that line, stopping can feel pointless, even fake. It isn't. Paul wrote this to people judging others, but it fits anyone: God's patience isn't permission; “the goodness of God” leads people to turn. So turn: agree to stop having sex, change when and where you're alone, and tell someone you trust. If marriage is the plan, plan it. God's kindness is meeting you here.",
+    "keywords": [
+      "already having sex",
+      "we're sleeping together",
+      "already sleeping together",
+      "we already had sex",
+      "moving in together",
+      "is it too late",
+      "how to stop having sex",
+      "starting over",
+      "secondary virginity",
+      "christian couple having sex"
+    ],
+    "interpretation": "sensitive-personal",
+    "image": {
+      "key": "sex-already",
+      "alt": "Tall wooden double doors stand open from a dim tiled room onto a small balcony and green rolling hills in soft daylight."
+    },
+    "relatedCardIds": [
+      "sex-past-forgiven",
+      "sex-why-wait"
+    ],
+    "study": {
+      "context": "Paul wrote Romans to house churches in Rome he had not yet visited. Chapter 1 describes how far people drift from God; chapter 2 turns to the reader who nods along and judges others while doing the same things. Paul's point is that no one stands above anyone else. The “riches of his goodness,” forbearance and patience are real, but they are meant to lead to repentance, a change of mind and direction, not to be taken for granted.",
+      "relatedPassages": [
+        {
+          "reference": "Psalm 51:10",
+          "note": "Traditionally tied to David's sin with Bathsheba (2 Samuel 12:13); once confronted, he stops hiding and asks God, “Create in me a clean heart.”"
+        },
+        {
+          "reference": "Proverbs 28:13",
+          "note": "Hiding something keeps you stuck, but bringing it into the open and turning from it is where mercy is found."
+        }
+      ],
+      "reflection": "What is one honest conversation you need to have this week, with each other or with someone you trust?",
+      "prayer": "God, I don't want to hide from You. Thank You for being kind to me here, and give us the courage to change what needs to change.",
+      "citations": [
+        "Psalm 51:1",
+        "2 Samuel 12:13"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "sex-hookups",
+    "slug": "is-hooking-up-a-big-deal-if-nobody-gets-hurt",
+    "status": "published",
+    "priority": 81,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "sex",
+    "tags": [
+      "sex",
+      "sexuality",
+      "body"
+    ],
+    "question": "Is hooking up a big deal if nobody gets hurt?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "1 Corinthians 6:16-18"
+        }
+      ],
+      "fullPassage": "1 Corinthians 6:12-20"
+    },
+    "explanation": "If you're both into it and nobody's lying, hooking up can look like no big deal. Some Corinthian believers seem to have said the same about sex, even paid sex: just a body thing, like eating. Paul says no: sex joins two people as “one body,” whether they mean it or not, so run from it. No strings is a promise sex can't keep. You can start over today.",
+    "keywords": [
+      "hooking up",
+      "hookups",
+      "one night stand",
+      "casual sex",
+      "friends with benefits",
+      "fwb",
+      "situationship",
+      "body count",
+      "is casual sex a sin",
+      "drunk hookup",
+      "link up",
+      "tinder",
+      "hookup",
+      "hook up"
+    ],
+    "interpretation": "direct-teaching",
+    "image": {
+      "key": "sex-hookups",
+      "alt": "A narrow city street after rain at dusk, lined with brick buildings and glowing streetlights, with a wide puddle in the foreground reflecting the lit windows."
+    },
+    "relatedCardIds": [
+      "sex-past-forgiven",
+      "sex-why-wait"
+    ],
+    "study": {
+      "context": "Corinth was a busy Roman city between two seaports, and, as across the empire, paying for sex was legal and widely accepted for men. (An ancient claim that a temple there kept a thousand prostitutes describes a much earlier era and is widely doubted.) Many scholars think “all things are lawful” and the line about food and the stomach were slogans some believers used to excuse it. Paul answers that the body is meant “for the Lord, and the Lord for the body.”",
+      "relatedPassages": [
+        {
+          "reference": "Genesis 2:24",
+          "note": "Paul is quoting this verse, where becoming “one flesh” comes with leaving home and being joined to a spouse."
+        },
+        {
+          "reference": "Proverbs 6:27-28",
+          "note": "Warning his son about adultery, a father asks whether anyone can hold fire close and not get burned; sex carries consequences you can't contain."
+        }
+      ],
+      "reflection": "Has sex without commitment ever left you feeling more connected, or more alone?",
+      "prayer": "God, I don't want to pretend this doesn't matter. Help me see my body and other people the way You do.",
+      "citations": [
+        "1 Corinthians 6:12-13"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "nudes-sending",
+    "slug": "is-it-bad-to-send-nudes-to-someone-i-trust",
+    "status": "published",
+    "priority": 83,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "nudes",
+    "tags": [
+      "nudes",
+      "body",
+      "worth"
+    ],
+    "question": "Is it bad to send nudes to someone I trust?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Romans 12:1-2"
+        }
+      ],
+      "fullPassage": "Romans 12:1-8"
+    },
+    "explanation": "You trust them, so it feels private and safe. But a sent pic isn't yours anymore: it can be saved, shared or used against you, and if anyone involved is under 18, it can be a crime, even between teens. Pressure to send is a red flag, not love. Paul, long before phones, urged believers to “present your bodies” to God. Already sent some? You're not ruined. Stop today.",
+    "keywords": [
+      "sending nudes",
+      "nudes",
+      "sexting",
+      "is sexting a sin",
+      "is it bad to send nudes",
+      "send pics",
+      "snapchat nudes",
+      "boyfriend asking for pics",
+      "girlfriend wants pics",
+      "pressured to send pics",
+      "spicy pics",
+      "is it illegal to send nudes under 18"
+    ],
+    "interpretation": "modern-application",
+    "care": "exploitation",
+    "image": {
+      "key": "nudes-sending",
+      "alt": "A red padlock hanging on a gray wire fence, with a soft blurred background."
+    },
+    "relatedCardIds": [
+      "nudes-threatened",
+      "sex-how-far"
+    ],
+    "study": {
+      "context": "Paul wrote Romans around AD 57 to believers in Rome. After eleven chapters on what God has done through Jesus, chapter 12 turns with the words “by the mercies of God”: because of grace, offer your whole self, body included, to God as worship, and let Him renew your mind instead of letting the world around you set the pattern. Paul isn't talking about photos, so applying this to nudes is a principle, not a direct command.",
+      "relatedPassages": [
+        {
+          "reference": "1 Corinthians 6:19-20",
+          "note": "In a passage about sexual sin, Paul says the Holy Spirit lives in you and that you are “not your own,” so your body is worth honoring."
+        },
+        {
+          "reference": "Proverbs 22:3",
+          "note": "A wise person sees trouble coming and steps out of its way, while the naive keep going and pay for it."
+        }
+      ],
+      "reflection": "What's really pushing you toward sending one: pressure, attention, or something else?",
+      "prayer": "God, remind me that my worth doesn't depend on anyone's reaction to my body. Help me treat myself like I belong to You."
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "nudes-threatened",
+    "slug": "someone-is-threatening-to-share-my-pics-what-do-i-do",
+    "status": "published",
+    "priority": 86,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "nudes",
+    "tags": [
+      "nudes",
+      "fear",
+      "shame"
+    ],
+    "question": "Someone is threatening to share my pics. What do I do?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Psalm 34:4-5"
+        }
+      ],
+      "fullPassage": "Psalm 34:1-10"
+    },
+    "explanation": "It's not your fault, you're not alone, and you can get through this. Don't pay or send anything else. Stop replying, but keep the chat and their username, and don't forward any pics. Block and report the account. Tell a parent or adult you trust today. A psalm tied to David's humiliating escape says God “delivered me from all my fears.” If it feels hopeless, call or text 988 now.",
+    "keywords": [
+      "sextortion",
+      "blackmail",
+      "someone threatening to leak my pics",
+      "someone has my pics and wants money",
+      "leaked nudes",
+      "being blackmailed with photos",
+      "scammer has my nudes",
+      "catfished",
+      "fake account asking for pics",
+      "instagram sextortion",
+      "snapchat blackmail",
+      "nudes leaked what do i do"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "exploitation",
+    "image": {
+      "key": "nudes-threatened",
+      "alt": "A red-topped lighthouse stands at the end of a stone pier as waves crash over the rocks and sunlight breaks through heavy gray clouds."
+    },
+    "relatedCardIds": [
+      "jesus-care-for-me",
+      "id-how-god-sees-me"
+    ],
+    "study": {
+      "context": "Psalm 34's heading ties it to the time David, on the run from King Saul, was recognized in the enemy city of Gath and escaped by pretending to be insane (1 Samuel 21:10-15, where the king is Achish; the heading calls him Abimelech). It was a frightening, humiliating moment, not a heroic one. The psalm is an acrostic, its verses following the order of the Hebrew alphabet, and it moves from fear to rescue: David cried out, God heard, and those who look to Him are not left in shame.",
+      "relatedPassages": [
+        {
+          "reference": "Psalm 46:1",
+          "note": "When it feels like everything is falling apart, God is called “a very present help in trouble,” right here and not far away."
+        },
+        {
+          "reference": "Ecclesiastes 4:9-10",
+          "note": "“Two are better than one,” because when one falls, the other helps them up; telling an adult you trust is wisdom, not weakness."
+        }
+      ],
+      "reflection": "Who is one adult you trust that you could tell today, even if it feels terrifying?",
+      "prayer": "God, I'm scared and embarrassed. Give me the courage to tell someone, and remind me I'm not alone in this.",
+      "citations": [
+        "1 Samuel 21:10-15"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "weed-legal",
+    "slug": "weed-is-legal-where-i-live-doesnt-that-make-it-okay",
+    "status": "published",
+    "priority": 85,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "weed",
+    "tags": [
+      "weed",
+      "freedom",
+      "wisdom"
+    ],
+    "question": "Weed is legal where I live. Doesn't that make it okay?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Galatians 5:13"
+        }
+      ],
+      "fullPassage": "Galatians 5:13-26"
+    },
+    "explanation": "Legal doesn't settle it: in the US, recreational weed is still federally illegal, and off-limits under 21. Paul told the Galatians they were free in Christ, then warned them not to use freedom to indulge themselves. A few verses later he names drunkenness, and getting high just to get high is hard to separate from that. Christians differ on medical use. Try a month off and see what happens.",
+    "keywords": [
+      "legal weed",
+      "recreational weed",
+      "medical marijuana",
+      "med card",
+      "dispensary",
+      "is it a sin if it's legal",
+      "weed is legal in my state",
+      "delta 8",
+      "420",
+      "stoned",
+      "blunt",
+      "joint"
+    ],
+    "interpretation": "modern-application",
+    "image": {
+      "key": "weed-legal",
+      "alt": "An empty desert highway with a double yellow center line runs straight toward distant mountains under a clear golden-hour sky, seen from road level."
+    },
+    "relatedCardIds": [
+      "habits-weed",
+      "weed-every-day"
+    ],
+    "study": {
+      "context": "Paul wrote to churches in Galatia, in what is now central Turkey, after teachers arrived insisting that non-Jewish believers be circumcised and keep the law of Moses to be accepted by God. Paul fights that hard: Christ has set them free (5:1). Then verse 13 turns the corner. Freedom isn't a license for self-indulgence; it's for serving each other in love. He goes on to set drunkenness against the Spirit's fruit, including self-control (5:21–23). He wasn't discussing civil law, but the principle carries.",
+      "relatedPassages": [
+        {
+          "reference": "Romans 13:1",
+          "note": "Paul tells believers to submit to the governing authorities, which is why federal law, age limits and local bans still count even where your state allows weed."
+        },
+        {
+          "reference": "1 Peter 2:16",
+          "note": "Peter tells believers to live as free people, but never to use that freedom as a cover for doing wrong."
+        }
+      ],
+      "reflection": "If your state banned weed tomorrow, would you stop, and what does your answer tell you?",
+      "prayer": "God, I don't want to hide behind what's allowed. Show me honestly what weed is doing in my life, and help me act on what You show me.",
+      "citations": [
+        "Galatians 5:1",
+        "Galatians 5:21",
+        "Galatians 5:22-23"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "weed-every-day",
+    "slug": "i-smoke-weed-every-day-just-to-feel-normal-is-that-a-problem",
+    "status": "published",
+    "priority": 78,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "weed",
+    "tags": [
+      "weed",
+      "addiction",
+      "anxiety"
+    ],
+    "question": "I smoke weed every day just to feel normal. Is that a problem?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Isaiah 55:2"
+        }
+      ],
+      "fullPassage": "Isaiah 55:1-7"
+    },
+    "explanation": "At first it seems to work: it takes the edge off, kills boredom, gets you to sleep. But needing weed every day just to feel normal is what dependence looks like, and over time it can make anxiety worse. Through Isaiah, God calls out to exiles spending money on what doesn't satisfy and invites them to come to Him instead. Ask what you're numbing, and tell someone you trust.",
+    "keywords": [
+      "smoking every day",
+      "wake and bake",
+      "daily smoker",
+      "weed addiction",
+      "cannabis use disorder",
+      "can't sleep without weed",
+      "weed for anxiety",
+      "smoking to cope",
+      "high every day",
+      "tolerance break",
+      "t break",
+      "quitting weed"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "addiction",
+    "image": {
+      "key": "weed-every-day",
+      "alt": "Mist hangs low over a still lake at sunrise, a pink sun glowing through the haze behind a dark stand of trees and a small dock, its light reflected in the water."
+    },
+    "relatedCardIds": [
+      "weed-legal",
+      "habits-keep-doing"
+    ],
+    "study": {
+      "context": "Isaiah 40–55 speaks to the people of Judah exiled in Babylon in the 500s BC. Many scholars think these chapters come from a later prophet in Isaiah's tradition; others hold that Isaiah wrote them ahead of time. Chapter 55 opens like a street vendor's cry: anyone who is thirsty, come and buy without money (55:1). God offers what wages couldn't buy: food that actually satisfies, life for the soul, and an everlasting covenant (55:3).",
+      "relatedPassages": [
+        {
+          "reference": "Psalm 62:1-2",
+          "note": "David describes waiting quietly on God as the place his soul finds rest and steadiness, a calm that doesn't wear off by morning."
+        },
+        {
+          "reference": "Psalm 94:19",
+          "note": "When anxious thoughts pile up, the psalmist finds that God's comfort meets him right in the middle of them."
+        }
+      ],
+      "reflection": "If you went a week without it, what feeling would show up first, and what might that feeling be trying to tell you?",
+      "prayer": "God, I've been reaching for this just to feel okay. Meet me in whatever I'm trying to numb, and give me the nerve to ask for help.",
+      "citations": [
+        "Isaiah 55:1",
+        "Isaiah 55:3"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "nic-vaping",
+    "slug": "is-vaping-a-sin",
+    "status": "published",
+    "priority": 88,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "nicotine",
+    "tags": [
+      "nicotine",
+      "freedom",
+      "addiction",
+      "body"
+    ],
+    "question": "Is vaping a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "2 Peter 2:19"
+        }
+      ],
+      "fullPassage": "2 Peter 2:17-22"
+    },
+    "explanation": "Vapes are everywhere, and vaping doesn't seem as bad as smoking. There's no verse about it, so nobody gets to invent one. But Peter, exposing teachers who promised freedom while enslaved themselves, says people become slaves to whatever overpowers them. Nicotine is highly addictive, and in the US you must be 21 to buy. Are you choosing it, or is it choosing you? If it's the second, help is real.",
+    "keywords": [
+      "is vaping a sin",
+      "vaping",
+      "vape",
+      "juul",
+      "elf bar",
+      "geek bar",
+      "lost mary",
+      "nic",
+      "hitting my vape",
+      "vape addiction",
+      "nic sick",
+      "head rush",
+      "juuling"
+    ],
+    "interpretation": "modern-application",
+    "care": "addiction",
+    "image": {
+      "key": "nic-vaping",
+      "alt": "Thick fog rolls through a forested valley seen from above, with shafts of light cutting through the mist between rows of tall dark trees."
+    },
+    "relatedCardIds": [
+      "nic-quit",
+      "nic-smoke-dip"
+    ],
+    "study": {
+      "context": "Second Peter presents itself as the apostle's farewell letter (1:14), though many scholars think a follower wrote it in his name. Chapter 2 warns about teachers who promised freedom while luring new believers back into the sexual indulgence they had just escaped (2:18). In verse 19 Peter turns their promise around: these teachers were enslaved themselves, because whatever overpowers you becomes your master. He wasn't writing about nicotine, but the principle fits any habit that runs you.",
+      "relatedPassages": [
+        {
+          "reference": "Romans 12:1",
+          "note": "Paul urges believers to offer their bodies to God as “a living sacrifice,” so what you put into your body is part of worship, not separate from it."
+        },
+        {
+          "reference": "Proverbs 25:28",
+          "note": "A person with no control over himself is pictured as a city with its walls broken down, open to whatever wants in."
+        }
+      ],
+      "reflection": "Is there anything you'd honestly struggle to do without hitting your vape first?",
+      "prayer": "God, my body is Yours. Show me honestly whether this is something I choose or something that's started choosing for me.",
+      "citations": [
+        "2 Peter 1:14",
+        "2 Peter 2:1",
+        "2 Peter 2:18"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "nic-smoke-dip",
+    "slug": "does-god-care-if-i-smoke-or-dip",
+    "status": "published",
+    "priority": 76,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "nicotine",
+    "tags": [
+      "nicotine",
+      "body",
+      "habits"
+    ],
+    "question": "Does God care if I smoke or dip?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "1 Corinthians 10:31"
+        }
+      ],
+      "fullPassage": "1 Corinthians 10:23-33"
+    },
+    "explanation": "A cig on break or a dip in the dugout takes the edge off, and everybody seems to do it. The Bible never mentions tobacco. But Paul, settling a fight over food offered to idols, said to “do all to the glory of God,” and that covers cigarettes and cans. You know what it costs you. God cares about all of you, lungs and gums included. Want out? He'll help.",
+    "keywords": [
+      "is smoking a sin",
+      "is dipping a sin",
+      "cigarettes",
+      "cigs",
+      "dip",
+      "chewing tobacco",
+      "zyn",
+      "nicotine pouches",
+      "packing a lip",
+      "lipper",
+      "copenhagen",
+      "grizzly",
+      "dipping"
+    ],
+    "interpretation": "modern-application",
+    "care": "addiction",
+    "image": {
+      "key": "nic-smoke-dip",
+      "alt": "Two hands cup a plain black ceramic mug against a dark sweater in soft side light, with the person's face out of frame."
+    },
+    "relatedCardIds": [
+      "nic-quit",
+      "nic-vaping"
+    ],
+    "study": {
+      "context": "Corinth's markets sold meat left over from pagan temple sacrifices, and the church argued about whether Christians could eat it. In chapters 8–10 Paul tells believers to stay away from idol feasts but says they may eat what's sold in the market, passing on it when eating would trouble someone else's conscience (10:25–29). Verse 31 sums up his answer: eating, drinking, everything. Paul wasn't writing about tobacco; the principle applied here is that ordinary daily habits are part of how we honor God.",
+      "relatedPassages": [
+        {
+          "reference": "3 John 1:2",
+          "note": "John's greeting wishes his friend good health along with a healthy soul, a small sign that bodies matter to God's people."
+        },
+        {
+          "reference": "Matthew 10:29-31",
+          "note": "Jesus says God notices every sparrow and has numbered the hairs on your head, so He is not indifferent to your body or your life."
+        }
+      ],
+      "reflection": "How many times today did you reach for it without even deciding to?",
+      "prayer": "God, You care about all of me, even this. Give me honest eyes about my habit and the help I need to change what needs changing.",
+      "citations": [
+        "1 Corinthians 10:25-29",
+        "1 Corinthians 10:20-21"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "nic-quit",
+    "slug": "im-hooked-on-nicotine-can-god-help-me-quit",
+    "status": "published",
+    "priority": 84,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "nicotine",
+    "tags": [
+      "nicotine",
+      "addiction",
+      "freedom"
+    ],
+    "question": "I'm hooked on nicotine. Can God help me quit?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "2 Corinthians 12:9"
+        }
+      ],
+      "fullPassage": "2 Corinthians 12:7-10"
+    },
+    "explanation": "Nicotine is seriously addictive, so if quitting feels impossible, that's not a character flaw. Paul begged God three times to remove what he called a thorn, and God answered that His grace was enough and His strength is “made perfect in weakness.” That strength shows up as real help: a quit line, or a doctor's advice on patches or gum. Using it isn't weak faith. If you slip, start again.",
+    "keywords": [
+      "quit vaping",
+      "quit smoking",
+      "quitting nicotine",
+      "nicotine withdrawal",
+      "cravings",
+      "relapse",
+      "quit zyn",
+      "quit dip",
+      "nicotine patch",
+      "nicotine gum",
+      "cold turkey",
+      "can't stop vaping"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "addiction",
+    "image": {
+      "key": "nic-quit",
+      "alt": "A small silhouetted hiker leans into the climb up a dark rocky ridge, with a low sun glowing over the sea beyond."
+    },
+    "relatedCardIds": [
+      "habits-keep-doing",
+      "nic-vaping"
+    ],
+    "study": {
+      "context": "Paul wrote 2 Corinthians to a church where rival teachers mocked him as weak and unimpressive (10:10). In chapter 12 he reluctantly describes a vision of paradise, then admits he was given a painful thorn and begged God three times to take it away. Nobody knows what it was; guesses range from illness to opposition. God didn't remove it. He promised grace that was enough, and Paul learned to boast about his weakness instead. The thorn was given, not chosen; the link here is weakness, not the habit.",
+      "relatedPassages": [
+        {
+          "reference": "Ecclesiastes 4:9-10",
+          "note": "The Teacher says two do better than one, because when one falls the other can help him up, which is why quitting goes better with someone in your corner."
+        },
+        {
+          "reference": "Micah 7:8",
+          "note": "Speaking for a people who fell because of their own sin (7:9), the prophet refuses to stay down: after falling he will rise, and the Lord will be his light in the dark."
+        }
+      ],
+      "reflection": "When does the craving hit hardest, and what's your plan for that exact moment?",
+      "prayer": "Jesus, I'm hooked, and I can't do this on my own strength. Be strong in my weakness, and help me start again every time I slip.",
+      "citations": [
+        "2 Corinthians 10:10",
+        "2 Corinthians 12:2-4",
+        "2 Corinthians 12:7-8",
+        "Micah 7:9"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "drink-is-it-sin",
+    "slug": "is-it-a-sin-to-drink-alcohol",
+    "status": "published",
+    "priority": 87,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "drinking",
+    "tags": [
+      "drinking",
+      "self-control",
+      "freedom"
+    ],
+    "question": "Is it a sin to drink alcohol?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Ephesians 5:18"
+        }
+      ],
+      "fullPassage": "Ephesians 5:15-21"
+    },
+    "explanation": "It's legal for adults, it's at every party, and Jesus turned water into wine at a wedding. The Bible doesn't ban drinking. It clearly calls getting drunk sin, and Paul sets drunkenness against being “filled with the Spirit”: led by God, not by alcohol. Christians differ on whether to drink at all, and if you're underage, the law settles it. If you drink, set your limit before the first one.",
+    "keywords": [
+      "is drinking a sin",
+      "is alcohol a sin",
+      "can christians drink",
+      "christians and alcohol",
+      "drinking beer",
+      "buzzed",
+      "tipsy",
+      "underage drinking",
+      "jesus turned water into wine",
+      "drinking at parties",
+      "having a few drinks",
+      "wine"
+    ],
+    "interpretation": "disputed-interpretation",
+    "image": {
+      "key": "drink-is-it-sin",
+      "alt": "A long dinner table in a dark room, set with rows of wine glasses and folded napkins and lit by low candlelight, with no people at it."
+    },
+    "relatedCardIds": [
+      "drink-wasted",
+      "habits-weed"
+    ],
+    "study": {
+      "context": "Ephesians is traditionally credited to Paul, writing as a prisoner, though some scholars think a follower wrote it in his name. It may have circulated among several churches around Ephesus, in what is now western Turkey. The second half turns from belief to daily life. Paul urges believers to live wisely and use their time well, then contrasts getting drunk with being filled by God's Spirit, which shows up as singing together, giving thanks, and putting one another first.",
+      "relatedPassages": [
+        {
+          "reference": "John 2:9-10",
+          "note": "At a wedding in Cana, Jesus turned water into wine, and the groom was told he had “kept the good wine until now.”"
+        },
+        {
+          "reference": "Romans 14:21",
+          "note": "Paul says it's good to skip wine, or anything else, if it would trip up someone else's faith, so love can limit your freedom."
+        }
+      ],
+      "reflection": "Could you go to the next party and not drink, and would that be easy or hard?",
+      "prayer": "God, thank You for good gifts. Keep me clear-headed, honest about my limits, and led by Your Spirit instead of whatever's in my cup.",
+      "citations": [
+        "Ephesians 4:1",
+        "Ephesians 5:15-17",
+        "Ephesians 5:19-21"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "drink-wasted",
+    "slug": "is-getting-wasted-every-weekend-really-a-problem",
+    "status": "published",
+    "priority": 80,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "drinking",
+    "tags": [
+      "drinking",
+      "addiction",
+      "self-control"
+    ],
+    "question": "Is getting wasted every weekend really a problem?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Proverbs 23:29-30"
+        }
+      ],
+      "fullPassage": "Proverbs 23:29-35"
+    },
+    "explanation": "Getting wasted feels good: you loosen up, forget the week, fit in. Proverbs answers with a riddle: who has sorrow, fights, bruises they can't explain, and bloodshot eyes? The ones who stay long at the drinks. So yes, Scripture calls getting drunk sin, and a weekly habit of it is a real problem. That's not a verdict on your worth. Try one weekend sober, and notice what shows up.",
+    "keywords": [
+      "getting wasted",
+      "getting drunk every weekend",
+      "binge drinking",
+      "blackout drunk",
+      "hungover",
+      "drinking to forget",
+      "pregaming",
+      "cross-faded",
+      "turnt",
+      "day drinking",
+      "am i an alcoholic",
+      "drinking problem"
+    ],
+    "interpretation": "direct-teaching",
+    "care": "addiction",
+    "image": {
+      "key": "drink-wasted",
+      "alt": "An empty asphalt road late at night, lit by tall streetlights and lined with dark trees, with no cars or people in sight."
+    },
+    "relatedCardIds": [
+      "drink-is-it-sin",
+      "habits-keep-doing"
+    ],
+    "study": {
+      "context": "Proverbs 22:17–24:22 is a section often called the sayings of the wise, short teachings addressed to a young man as “my son.” This poem (23:29–35) is one of the Bible's most vivid portraits of drunkenness. It opens with riddle-like questions, pictures the wine looking beautiful in the cup, and warns that in the end it bites like a snake. It closes with the drinker so numb he never felt the beating he took, already looking for another drink.",
+      "relatedPassages": [
+        {
+          "reference": "1 Peter 4:3-4",
+          "note": "Peter says believers have spent enough of their lives on drunkenness and partying, and admits old friends may think it's strange when you stop joining in."
+        },
+        {
+          "reference": "1 Corinthians 6:10-11",
+          "note": "Paul lists drunkards among those who won't inherit God's kingdom, then tells the church “such were some of you,” because Jesus had washed them clean."
+        }
+      ],
+      "reflection": "What are you really trying to feel, or not feel, when you drink to get drunk?",
+      "prayer": "God, I don't want my weekends to own me. Show me what I'm running from, and be with me this weekend when I choose differently.",
+      "citations": [
+        "Proverbs 23:19",
+        "Proverbs 23:31-35"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "steroids-sin",
+    "slug": "is-it-wrong-to-take-steroids-to-get-bigger",
+    "status": "published",
+    "priority": 82,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "steroids",
+    "tags": [
+      "steroids",
+      "body",
+      "wisdom"
+    ],
+    "question": "Is it wrong to take steroids to get bigger?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "1 Timothy 4:8"
+        }
+      ],
+      "fullPassage": "1 Timothy 4:6-10"
+    },
+    "explanation": "Steroids work; that's why people take them. Scripture is silent on steroids but clear on honesty and the law: without a prescription they're illegal in the US, and in tested sports they're cheating. Heart, liver, hormone and mood risks are real. Paul says training the body has some value, but godliness pays off now and forever. Prescribed treatment is different. Already on a cycle? Talk to a doctor.",
+    "keywords": [
+      "is taking steroids a sin",
+      "steroids",
+      "roids",
+      "juicing",
+      "gear",
+      "tren",
+      "test cycle",
+      "running a cycle",
+      "is trt a sin",
+      "peds",
+      "performance enhancing drugs",
+      "natty or not",
+      "sarms",
+      "sarm"
+    ],
+    "interpretation": "modern-application",
+    "care": "health",
+    "image": {
+      "key": "steroids-sin",
+      "alt": "A black-and-white view through a squat rack in an empty gym, with a plate-loaded barbell resting on the rack in front of a wall of dumbbells."
+    },
+    "relatedCardIds": [
+      "steroids-never-enough",
+      "id-comparison"
+    ],
+    "study": {
+      "context": "First Timothy is a letter from Paul to Timothy, his younger coworker leading the church in Ephesus, though scholars debate whether Paul wrote it himself or a later follower wrote in his name. False teachers there pushed strict rules about food and marriage. Paul answers that what God made is good, then borrows gym language familiar in any Greek city: the word he uses for exercise is the root of our word gymnasium. Training the body helps, he says, but training in godliness matters more.",
+      "relatedPassages": [
+        {
+          "reference": "2 Timothy 2:5",
+          "note": "Paul uses athletics as a picture of faithful ministry, but the point is plain: an athlete isn't crowned unless he competes by the rules, and doping in a tested sport breaks them."
+        },
+        {
+          "reference": "Proverbs 10:9",
+          "note": "The person of integrity walks secure while a crooked path eventually gets found out, which matters in a gym culture where people lie about being natural."
+        }
+      ],
+      "reflection": "What do you think getting bigger would finally give you?",
+      "prayer": "God, I want to be strong, but not at any cost. Help me train hard, play fair, and care more about who I'm becoming than how I look.",
+      "citations": [
+        "1 Timothy 1:3",
+        "1 Timothy 4:3-4",
+        "1 Timothy 4:7"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "steroids-never-enough",
+    "slug": "why-do-i-never-feel-big-enough",
+    "status": "published",
+    "priority": 79,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "steroids",
+    "tags": [
+      "steroids",
+      "body",
+      "worth"
+    ],
+    "question": "Why do I never feel big enough?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "1 Samuel 16:7"
+        }
+      ],
+      "fullPassage": "1 Samuel 16:1-13"
+    },
+    "explanation": "Gym culture and your feed can make anyone feel small. Samuel, sent to anoint Israel's next king, was sure the tall oldest brother was the one. God said no: people look at “the outward appearance,” but He looks at the heart. If you keep gaining and still can't stop feeling small, that can be a sign of muscle dysmorphia, and a counselor can help. You're more than your size.",
+    "keywords": [
+      "never feel big enough",
+      "muscle dysmorphia",
+      "body dysmorphia",
+      "bigorexia",
+      "body image for guys",
+      "insecure about my body",
+      "skinny guy",
+      "hardgainer",
+      "comparing physiques",
+      "not muscular enough",
+      "always bulking",
+      "hate my body"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "mental-health",
+    "image": {
+      "key": "steroids-never-enough",
+      "alt": "A wall of dark blue lockers in an empty, shadowy room, with a slant of light falling across the tiled floor."
+    },
+    "relatedCardIds": [
+      "id-comparison",
+      "steroids-sin"
+    ],
+    "study": {
+      "context": "First Samuel tells how Israel moved from judges to kings. Saul, the first king, is introduced as the most handsome man in Israel and a head taller than anyone else. After God rejected Saul, He sent the prophet Samuel to Jesse's family in Bethlehem to anoint a new king. Samuel assumed the oldest son, Eliab, was the one. God passed over seven sons and chose David, the youngest, who was out with the sheep. The text even calls David good-looking; looks weren't the problem, they just weren't the measure.",
+      "relatedPassages": [
+        {
+          "reference": "Psalm 147:10-11",
+          "note": "In a world that measured power by warhorses and soldiers, the psalm says God isn't impressed by “the strength of the horse” or “the legs of a man,” but delights in people who honor Him and hope in His love."
+        },
+        {
+          "reference": "2 Corinthians 4:16",
+          "note": "Worn down by hardship, Paul admits his body is wearing out while his inner life is “renewed day by day,” a reminder that your body was never meant to carry your worth."
+        }
+      ],
+      "reflection": "If you hit your goal size tomorrow, do you honestly think you'd finally feel like enough?",
+      "prayer": "God, I'm tired of never feeling like enough. Help me see myself the way You do, from the heart out.",
+      "citations": [
+        "1 Samuel 9:2",
+        "1 Samuel 16:1",
+        "1 Samuel 16:10-12"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "gambling-betting",
+    "slug": "is-sports-betting-a-sin",
+    "status": "published",
+    "priority": 81,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "gambling",
+    "tags": [
+      "gambling",
+      "money",
+      "contentment"
+    ],
+    "question": "Is sports betting a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Hebrews 13:5"
+        }
+      ],
+      "fullPassage": "Hebrews 13:5-6"
+    },
+    "explanation": "A few bucks on the game makes it more fun, the apps are legal for adults in lots of places, and the Bible never directly addresses gambling. Christians disagree about small bets between friends. But Hebrews says don't let money run your life: be content, because God has promised never to leave you. Betting apps are built to keep you betting. Add up what you've really lost this year.",
+    "keywords": [
+      "is sports betting a sin",
+      "is gambling a sin",
+      "sports betting",
+      "betting apps",
+      "draftkings",
+      "fanduel",
+      "prizepicks",
+      "parlay",
+      "online casino",
+      "poker",
+      "lottery",
+      "loot boxes"
+    ],
+    "interpretation": "modern-application",
+    "image": {
+      "key": "gambling-betting",
+      "alt": "Floodlights beam through thick fog over an empty sports field at night, with a goal faintly visible in the distance."
+    },
+    "relatedCardIds": [
+      "money-want-rich",
+      "gambling-cant-stop"
+    ],
+    "study": {
+      "context": "Hebrews closes with a run of practical commands for believers under pressure, some of whom had already had their property seized for their faith (10:34). Its author is unknown. In verse 5 the Greek word behind “without covetousness” literally means not loving silver, which is why some translations say free from the love of money. The writer grounds contentment in God's promise never to abandon His people, echoing Joshua 1:5.",
+      "relatedPassages": [
+        {
+          "reference": "Ecclesiastes 5:10",
+          "note": "The Teacher observes that whoever loves money will “not be satisfied with silver,” because more never feels like enough."
+        },
+        {
+          "reference": "Proverbs 28:22",
+          "note": "Proverbs warns that someone rushing after riches doesn't see the poverty coming."
+        }
+      ],
+      "reflection": "If a friend showed you their betting history, what would you honestly tell them?",
+      "prayer": "God, I want to be content with what You've given me. Show me if money has more of my heart than I think.",
+      "citations": [
+        "Hebrews 10:34",
+        "Joshua 1:5"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "gambling-cant-stop",
+    "slug": "i-cant-stop-betting-and-im-hiding-my-losses-what-now",
+    "status": "published",
+    "priority": 77,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "gambling",
+    "tags": [
+      "gambling",
+      "addiction",
+      "money"
+    ],
+    "question": "I can't stop betting, and I'm hiding my losses. What now?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Proverbs 28:13"
+        }
+      ],
+      "fullPassage": "Proverbs 28:13-14"
+    },
+    "explanation": "You keep thinking one more win will fix it, so you chase losses and hide the damage. This proverb is about any wrongdoing, and it's blunt: covering it up won't work, but confessing it and walking away brings mercy. Delete the apps and use self-exclusion. Tell God the truth, then tell one person you trust the real number this week. His mercy is bigger than the hole you're in.",
+    "keywords": [
+      "gambling addiction",
+      "can't stop betting",
+      "chasing losses",
+      "chasing",
+      "down bad",
+      "lost my rent betting",
+      "lost money betting",
+      "hiding gambling losses",
+      "gambling debt",
+      "lying about gambling",
+      "self exclusion",
+      "problem gambling"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "addiction",
+    "image": {
+      "key": "gambling-cant-stop",
+      "alt": "A single black pendant lamp hangs over an empty wooden table with small cups and bowls in a dim room with closed blinds and empty chairs."
+    },
+    "relatedCardIds": [
+      "gambling-betting",
+      "habits-keep-doing"
+    ],
+    "study": {
+      "context": "Proverbs gathers short sayings of practical wisdom, many credited to Solomon; chapters 25–29 are introduced as his proverbs, copied by King Hezekiah's men (25:1). Verse 13 sets two responses to wrongdoing side by side. The first is covering it up. The second pairs two verbs that belong together: confessing names the wrong out loud, and forsaking means actually leaving it behind. The next verse warns that a hardened heart leads to trouble.",
+      "relatedPassages": [
+        {
+          "reference": "James 5:16",
+          "note": "James tells believers to confess their sins to one another and pray for each other, linking honesty with healing."
+        },
+        {
+          "reference": "Luke 15:20",
+          "note": "When the son who wasted everything finally heads home, his father sees him a long way off and runs to meet him."
+        }
+      ],
+      "reflection": "Who is one person you could tell the real number to this week, and what's stopping you?",
+      "prayer": "God, I'm done hiding this from You. Give me the courage to tell someone the truth and the strength to walk away.",
+      "citations": [
+        "Proverbs 25:1",
+        "Proverbs 28:14"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "cuss-is-it-sin",
+    "slug": "is-cussing-a-sin",
+    "status": "published",
+    "priority": 83,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "cussing",
+    "tags": [
+      "cussing",
+      "self-control",
+      "wisdom"
+    ],
+    "question": "Is cussing a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Ephesians 4:29"
+        }
+      ],
+      "fullPassage": "Ephesians 4:29-32"
+    },
+    "explanation": "Everyone at school or work talks this way, and sometimes a cuss word feels like the only one that fits. The Bible never lists banned words, and Christians disagree on which count. Paul's concern is bigger than vocabulary: let nothing rotten come out of your mouth, only words that build people up. Slurs, put-downs, and cruel or dirty jokes fail that test fast. Notice who your words land on.",
+    "keywords": [
+      "is cussing a sin",
+      "can christians cuss",
+      "is saying damn a sin",
+      "is saying hell a sin",
+      "is saying crap a sin",
+      "cussing",
+      "cursing",
+      "swearing",
+      "swear words",
+      "f word",
+      "dirty jokes",
+      "trash talk"
+    ],
+    "interpretation": "disputed-interpretation",
+    "image": {
+      "key": "cuss-is-it-sin",
+      "alt": "A lone basketball hoop on a curved metal pole stands in silhouette against a hazy orange sunset sky over an empty court."
+    },
+    "relatedCardIds": [
+      "cuss-omg",
+      "anger-temper"
+    ],
+    "study": {
+      "context": "Ephesians is traditionally credited to Paul, though some scholars think a close follower wrote it in his name. Chapter 4 describes how life changes for people who belong to Jesus: they stop lying and stealing, and they deal with anger before it festers. The Greek word translated “corrupt” was used for things gone rotten, like spoiled fruit. Instead, Paul wants words that build others up and give grace to those who hear. Two verses later he names bitterness, slander, and malice.",
+      "relatedPassages": [
+        {
+          "reference": "Ephesians 5:4",
+          "note": "In the next chapter, Paul names filthiness, foolish talk, and crude joking as out of place, and offers “giving of thanks” as the better use of your mouth."
+        },
+        {
+          "reference": "James 3:9-10",
+          "note": "James calls out how strange it is to praise God and then curse people made in His image with the same mouth."
+        }
+      ],
+      "reflection": "Who has been on the receiving end of your words this week, and did they walk away built up or torn down?",
+      "prayer": "God, I want my words to build people up, not tear them down. Show me where my mouth needs to change.",
+      "citations": [
+        "Ephesians 4:25-28",
+        "Ephesians 4:31"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "cuss-omg",
+    "slug": "is-saying-omg-a-sin",
+    "status": "published",
+    "priority": 78,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "cussing",
+    "tags": [
+      "cussing",
+      "faith",
+      "wisdom"
+    ],
+    "question": "Is saying OMG a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Exodus 20:7"
+        }
+      ],
+      "fullPassage": "Exodus 20:1-17"
+    },
+    "explanation": "Almost everyone says it without thinking. One of the Ten Commandments warns against using God's name emptily or falsely, including swearing by Him to back a lie. Many Christians believe a casual OMG breaks it; others think it's mainly about bigger misuses, like claiming God's backing for your own agenda. Wherever you land, His name matters. Try using it more when you're actually talking to Him.",
+    "keywords": [
+      "omg",
+      "oh my god",
+      "is omg a sin",
+      "taking the lord's name in vain",
+      "third commandment",
+      "second commandment",
+      "god's name in vain",
+      "oh my gosh",
+      "i swear to god",
+      "using jesus as a swear word",
+      "saying god's name"
+    ],
+    "interpretation": "disputed-interpretation",
+    "image": {
+      "key": "cuss-omg",
+      "alt": "Low golden light hits a jagged rock peak above a slope of dry desert grass, under a wide sky streaked with pink and blue clouds."
+    },
+    "relatedCardIds": [
+      "cuss-is-it-sin",
+      "prayer-dont-know-how"
+    ],
+    "study": {
+      "context": "Exodus 20 records the Ten Commandments, given at Mount Sinai soon after the exodus from Egypt. In the ancient world, people swore by a god's name to back up promises and testimony, so misusing the Lord's name could mean calling Him as witness to a lie. The Hebrew behind “in vain” is often explained as lifting up or carrying His name for emptiness. Scholars differ on how far it reaches, but many see it as covering any use of His name that treats Him lightly.",
+      "relatedPassages": [
+        {
+          "reference": "Leviticus 19:12",
+          "note": "The Law spells out one clear misuse of God's name: to “swear by my name falsely,” which profanes it."
+        },
+        {
+          "reference": "Matthew 6:9",
+          "note": "Jesus teaches His followers to begin prayer by asking that God's name be treated as holy."
+        }
+      ],
+      "reflection": "When God's name comes out of your mouth, how often are you actually talking to Him?",
+      "prayer": "God, I want Your name to mean something when I say it. Teach me to talk to You, not just about You."
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "lgbtq-is-gay-a-sin",
+    "slug": "is-being-gay-a-sin",
+    "status": "published",
+    "priority": 92,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "lgbtq",
+    "tags": [
+      "lgbtq",
+      "sexuality",
+      "identity"
+    ],
+    "question": "Is being gay a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Matthew 19:4-6"
+        }
+      ],
+      "fullPassage": "Matthew 19:3-12"
+    },
+    "explanation": "Same-sex attraction isn't the same as acting on it; even Jesus was tempted. Asked about divorce, He went back to creation: God made them “male and female,” and the two become one flesh. Historic Christian teaching keeps sex for that marriage, so it calls gay sex sin, which can mean a costly call to celibacy. Some churches read it differently. You're not more sinful than anyone, and God loves you.",
+    "keywords": [
+      "is being gay a sin",
+      "can i be gay and christian",
+      "queer",
+      "gay christian",
+      "is being lesbian a sin",
+      "is being bi a sin",
+      "same-sex attraction",
+      "ssa",
+      "homosexuality",
+      "same-sex marriage",
+      "what does the bible say about gay people",
+      "leviticus 18:22",
+      "gay",
+      "lesbian",
+      "bisexual",
+      "bi"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "crisis",
+    "image": {
+      "key": "lgbtq-is-gay-a-sin",
+      "alt": "Empty wooden rocking chairs line a long covered porch beside a red brick wall, lit by warm late-afternoon sun with autumn trees beyond the white railing."
+    },
+    "relatedCardIds": [
+      "lgbtq-does-god-hate-me",
+      "sex-before-marriage"
+    ],
+    "study": {
+      "context": "In Jesus' day, rabbis argued over what grounds let a man divorce his wife. Jesus answered by going back to creation, joining Genesis 1:27 and 2:24, then spoke of some who never marry (19:10-12). He never addressed same-sex relationships directly; the main texts that do are Leviticus 18:22, Romans 1:26-27 and 1 Corinthians 6:9-11. The church has historically read them as ruling out same-sex sex, and some traditional churches add that the desire itself isn't morally neutral. Some scholars argue the texts targeted exploitative practices.",
+      "relatedPassages": [
+        {
+          "reference": "Hebrews 4:15",
+          "note": "Jesus was tempted in every way we are, “yet without sin,” so being tempted is not the same as sinning, and He understands what it feels like."
+        },
+        {
+          "reference": "Romans 1:26-27",
+          "note": "Paul's clearest words on same-sex sex call it “against nature,” inside a larger argument that everyone has turned from God: the list that follows includes envy, boasting and disobeying parents, and then he warns anyone judging others (2:1)."
+        }
+      ],
+      "reflection": "What would change if you believed God's love for you isn't up for debate while you work through this?",
+      "prayer": "God, You know my heart and every question I'm carrying about this. Help me hear You above all the noise, and remind me that I'm loved.",
+      "citations": [
+        "Matthew 19:3",
+        "Matthew 19:10-12",
+        "Genesis 1:27",
+        "Genesis 2:24",
+        "Leviticus 18:22",
+        "1 Corinthians 6:9-11",
+        "Romans 1:29-31",
+        "Romans 2:1"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "lgbtq-does-god-hate-me",
+    "slug": "im-attracted-to-the-same-sex-does-god-hate-me",
+    "status": "published",
+    "priority": 90,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "lgbtq",
+    "tags": [
+      "lgbtq",
+      "worth",
+      "belonging"
+    ],
+    "question": "I'm attracted to the same sex. Does God hate me?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "John 3:16-17"
+        }
+      ],
+      "fullPassage": "John 3:1-21"
+    },
+    "explanation": "You didn't choose this, and you might be scared of what it means. No, God does not hate you. John's Gospel says God “so loved the world” that He gave His Son, and sent Him to save the world, not condemn it. That world includes you. Hating yourself isn't holiness, and you're not more sinful than anyone. Don't carry this alone: tell one safe person.",
+    "keywords": [
+      "does god hate gay people",
+      "does god hate me",
+      "am i going to hell for being gay",
+      "i think i'm gay",
+      "attracted to the same gender",
+      "i didn't choose to be gay",
+      "gay and scared",
+      "am i gay",
+      "still in the closet",
+      "ssa",
+      "does god love gay people",
+      "hate myself for being gay"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "crisis",
+    "image": {
+      "key": "lgbtq-does-god-hate-me",
+      "alt": "A small yellow kite flies high in a soft blue sky scattered with white clouds, its thin string trailing down to the lower left of the frame."
+    },
+    "relatedCardIds": [
+      "lgbtq-is-gay-a-sin",
+      "id-how-god-sees-me"
+    ],
+    "study": {
+      "context": "Nicodemus, a Pharisee and a ruler of the Jews, came to Jesus at night (3:1-2), perhaps so no one would see. Jesus told him he must be born again, or from above, and pointed to the serpent Moses lifted up on a pole in the wilderness (3:14; Numbers 21:8-9) as a picture of His own death. Scholars debate where Jesus' words end and John's reflection begins, but the point is the same: God sent His Son out of love, to rescue, not to condemn.",
+      "relatedPassages": [
+        {
+          "reference": "Romans 8:38-39",
+          "note": "Paul lists every power he can think of and says none of it can separate God's people from His love in Christ, and your attractions aren't the exception."
+        },
+        {
+          "reference": "Isaiah 49:15-16",
+          "note": "To His people, who felt abandoned, God says that even if a mother could forget her own baby, He will not forget them, a promise for anyone afraid of how family might react."
+        }
+      ],
+      "reflection": "What have you assumed God feels about you, and where did that idea really come from?",
+      "prayer": "God, I didn't ask for this, and I'm scared. Help me believe that nothing can separate me from Your love.",
+      "citations": [
+        "John 3:1-2",
+        "John 3:3",
+        "John 3:14",
+        "Numbers 21:8-9"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "lgbtq-friend-came-out",
+    "slug": "my-friend-just-came-out-to-me-what-do-i-say",
+    "status": "published",
+    "priority": 82,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "lgbtq",
+    "tags": [
+      "lgbtq",
+      "friendship",
+      "love"
+    ],
+    "question": "My friend just came out to me. What do I say?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Proverbs 17:17"
+        }
+      ],
+      "fullPassage": "Proverbs 17:17"
+    },
+    "explanation": "They just trusted you with something huge, maybe something they've been scared to say for years. Proverbs says a friend loves “at all times,” and a brother is born for the hard moments. So listen more than you talk, thank them for trusting you, and don't out them; if they're in danger, tell a trusted adult. You can love someone well without settling every question tonight.",
+    "keywords": [
+      "my friend came out",
+      "friend came out as gay",
+      "what to say when someone comes out",
+      "friend came out as trans",
+      "friend told me they're bi",
+      "best friend is lesbian",
+      "came out",
+      "coming out",
+      "how to support a gay friend",
+      "can christians have gay friends",
+      "should i tell anyone my friend is gay"
+    ],
+    "interpretation": "modern-application",
+    "image": {
+      "key": "lgbtq-friend-came-out",
+      "alt": "Two friends seen from behind sit side by side on a metal guardrail at sunset, looking out over a field under a warm golden sky."
+    },
+    "relatedCardIds": [
+      "lgbtq-is-gay-a-sin",
+      "lgbtq-does-god-hate-me"
+    ],
+    "study": {
+      "context": "Proverbs is a collection of short sayings, linked to Solomon and other wise teachers, meant to train young people for everyday life. Most proverbs are built in pairs of lines. Many readers take the second line of 17:17 as building on the first: real friendship shows up when life gets hard. Proverbs contrasts that loyalty with fair-weather friends who vanish when you're down (19:4, 7) and prizes a friend who sticks closer than a brother (18:24).",
+      "relatedPassages": [
+        {
+          "reference": "Proverbs 11:13",
+          "note": "A trustworthy person keeps a confidence instead of spreading it, so your friend's story is theirs to tell, not yours, unless they're in danger and a trusted adult needs to know."
+        },
+        {
+          "reference": "James 1:19",
+          "note": "James says to be “swift to hear, slow to speak,” the best place to start when a friend opens up."
+        }
+      ],
+      "reflection": "If you were the one who just came out, what would you hope your friend said first?",
+      "prayer": "God, help me be the friend they need right now. Make me quick to listen and slow to speak, and help me love them well.",
+      "citations": [
+        "Proverbs 18:24",
+        "Proverbs 19:4",
+        "Proverbs 19:7"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "lgbtq-transgender",
+    "slug": "is-being-trans-a-sin",
+    "status": "published",
+    "priority": 85,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "lgbtq",
+    "tags": [
+      "lgbtq",
+      "gender",
+      "identity"
+    ],
+    "question": "Is being trans a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Genesis 1:27"
+        }
+      ],
+      "fullPassage": "Genesis 1:26-31"
+    },
+    "explanation": "If your body feels wrong, that's real pain, and feeling it isn't sin. Scripture never mentions gender identity as we know it. Genesis says God made humans in His image, “male and female,” and called it very good. Catholic, Orthodox and most evangelical churches teach your body's sex is part of that design and don't support transition; some affirm it. God loves you. Talk to a counselor and someone safe.",
+    "keywords": [
+      "is being trans a sin",
+      "what does the bible say about transgender",
+      "ftm",
+      "can i be trans and christian",
+      "trans",
+      "nonbinary",
+      "gender dysphoria",
+      "mtf",
+      "born in the wrong body",
+      "questioning my gender",
+      "does god make mistakes",
+      "pronouns"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "crisis",
+    "image": {
+      "key": "lgbtq-transgender",
+      "alt": "A warm golden patch of window light falls down a plain wall and onto rumpled white bedding in a quiet, dim room."
+    },
+    "relatedCardIds": [
+      "lgbtq-does-god-hate-me",
+      "id-how-god-sees-me"
+    ],
+    "study": {
+      "context": "Genesis 1 is a carefully ordered, poem-like account of creation. Many scholars note that ancient Near Eastern kings were sometimes called the image of a god; Genesis gives that dignity to every human being. Verse 27 names humanity male and female, and God calls all He made very good (1:31). The Bible gives no direct teaching on gender identity as we discuss it now, so Christians reason from texts like this one, Deuteronomy 22:5 on cross-dressing, and Isaiah 56:3-5's welcome of eunuchs, and reach different conclusions.",
+      "relatedPassages": [
+        {
+          "reference": "Isaiah 43:1",
+          "note": "Speaking to Israel, God says He formed His people, has called them by name, and that they are His."
+        },
+        {
+          "reference": "Psalm 34:18",
+          "note": "God is described as near to the brokenhearted, close in the middle of the distress, not waiting at a distance for you to sort yourself out."
+        }
+      ],
+      "reflection": "Who is one safe person you could be honest with about how you feel about your body and your gender?",
+      "prayer": "God, You made me and You know everything I feel about my body. Stay close in the confusion, and lead me to people who will help.",
+      "citations": [
+        "Genesis 1:31",
+        "Deuteronomy 22:5",
+        "Isaiah 56:3-5"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "abortion-is-it-a-sin",
+    "slug": "is-abortion-a-sin",
+    "status": "published",
+    "priority": 89,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "abortion",
+    "tags": [
+      "abortion",
+      "pregnancy",
+      "grace"
+    ],
+    "question": "Is abortion a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Psalm 139:13"
+        }
+      ],
+      "fullPassage": "Psalm 139:13-16"
+    },
+    "explanation": "Maybe it's a debate to you; maybe it's personal. Abortion isn't named in Scripture, but David pictures God shaping him “in my mother's womb.” Early Christians rejected it; Catholic, Orthodox and most evangelical churches still teach it takes a human life, so it's sin. Some churches disagree, and Christians differ on hard cases like a mother's life at risk. If this is your story, God loves you; forgiveness is real.",
+    "keywords": [
+      "is abortion a sin",
+      "is abortion murder",
+      "what does the bible say about abortion",
+      "does the bible mention abortion",
+      "when does life begin",
+      "abortion",
+      "abortion pill",
+      "is abortion ever okay",
+      "christian view on abortion",
+      "psalm 139 womb",
+      "jeremiah 1:5",
+      "is abortion okay if her life is at risk"
+    ],
+    "interpretation": "modern-application",
+    "care": "pregnancy",
+    "image": {
+      "key": "abortion-is-it-a-sin",
+      "alt": "A young green plant in a small pot sits on an empty wooden chair beneath a row of windows, catching soft light in a dim room."
+    },
+    "relatedCardIds": [
+      "abortion-forgiven",
+      "abortion-pregnant-scared"
+    ],
+    "study": {
+      "context": "Psalm 139 is a prayer, credited to David in its heading, about being fully known by God, even before he speaks. Verses 13–16 turn to his beginnings, in poetic images of being covered in the womb, woven in secret, and written in God's book before his days began. It's poetry, not a lecture on biology or abortion, but it shows a person known before birth. The Didache, an early Christian manual usually dated to the late first or early second century, tells believers not to murder a child by abortion.",
+      "relatedPassages": [
+        {
+          "reference": "Jeremiah 1:5",
+          "note": "God tells Jeremiah He knew him before forming him in the womb; it's about his call as a prophet, but it assumes a person God knew before birth."
+        },
+        {
+          "reference": "Luke 1:41-44",
+          "note": "Elizabeth's unborn son John “leaped in her womb” at Mary's greeting, and Luke uses the same Greek word for him as for the newborn Jesus (2:12)."
+        }
+      ],
+      "reflection": "Does this question feel like a debate to you, or like something personal?",
+      "prayer": "God, You knew me before anyone saw me. Give me Your heart for life, and Your grace for everyone this touches.",
+      "citations": [
+        "Psalm 139:1-4",
+        "Psalm 139:15-16",
+        "Luke 2:12"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "abortion-forgiven",
+    "slug": "i-had-an-abortion-can-god-ever-forgive-me",
+    "status": "published",
+    "priority": 88,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "abortion",
+    "tags": [
+      "abortion",
+      "grace",
+      "shame"
+    ],
+    "question": "I had an abortion. Can God ever forgive me?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Psalm 32:5"
+        }
+      ],
+      "fullPassage": "Psalm 32:1-7"
+    },
+    "explanation": "Yes. Maybe it was years ago and you've never told anyone. Maybe you pushed for it or paid for it. Maybe someone pressured you, and their pressure isn't yours to carry. David wrote that hiding his sin wore him down until he confessed, and God forgave “the iniquity of my sin.” That's for you too. If grief hits later, post-abortion support can help. God loves you; this doesn't define you.",
+    "keywords": [
+      "had an abortion",
+      "can god forgive abortion",
+      "abortion regret",
+      "post abortion guilt",
+      "post abortion grief",
+      "abortion forgiveness",
+      "i paid for an abortion",
+      "i pressured my girlfriend to get an abortion",
+      "my parents made me get an abortion",
+      "abortion pill guilt",
+      "will i go to hell for abortion",
+      "is abortion unforgivable"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "mental-health",
+    "image": {
+      "key": "abortion-forgiven",
+      "alt": "Gentle hills covered in clean, untouched snow, dotted with bare trees and thin fence lines under a soft pastel sky."
+    },
+    "relatedCardIds": [
+      "abortion-is-it-a-sin",
+      "forgive-myself"
+    ],
+    "study": {
+      "context": "Psalm 32 is credited to David in its heading and is one of the church's seven traditional penitential psalms, prayers of confession. Many readers link it to his sin with Bathsheba and the arranged death of her husband (2 Samuel 11–12), though the psalm doesn't name the occasion. It moves from the weight of hiding sin to the relief of confessing it, then calls God a hiding place (32:7). Paul later quotes its opening lines to show that forgiveness is God's gift, not earned (Romans 4:6–8).",
+      "relatedPassages": [
+        {
+          "reference": "Isaiah 1:18",
+          "note": "Through Isaiah, God calls His people to come back to Him and promises that even the deepest stain can be made “as white as snow.”"
+        },
+        {
+          "reference": "Romans 8:1",
+          "note": "Paul writes, “There is therefore now no condemnation” for those in Christ Jesus, so God is not holding this over you."
+        }
+      ],
+      "reflection": "What would it look like to stop punishing yourself for something God has already forgiven?",
+      "prayer": "God, You know what happened and what I still carry. I'm bringing it to You; help me believe You've really forgiven me.",
+      "citations": [
+        "2 Samuel 11:14-15",
+        "2 Samuel 12:13",
+        "Romans 4:6-8",
+        "Psalm 32:1-2",
+        "Psalm 32:3-4",
+        "Psalm 32:7"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "abortion-pregnant-scared",
+    "slug": "im-pregnant-and-im-scared-what-do-i-do",
+    "status": "published",
+    "priority": 87,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "abortion",
+    "tags": [
+      "abortion",
+      "pregnancy",
+      "fear"
+    ],
+    "question": "I'm pregnant and I'm scared. What do I do?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Genesis 16:11"
+        }
+      ],
+      "fullPassage": "Genesis 16:7-13"
+    },
+    "explanation": "It feels like your whole life just changed overnight. Breathe. Hagar was pregnant, mistreated, and alone in the wilderness when God found her and named her son Ishmael, meaning God hears. He hears you too, and He loves you. You don't have to decide everything tonight. Tell someone you trust and see a doctor. There's more help than it feels like, for you and your baby.",
+    "keywords": [
+      "i'm pregnant and scared",
+      "pregnant and scared",
+      "unplanned pregnancy",
+      "pregnancy scare",
+      "positive pregnancy test",
+      "teen pregnancy",
+      "pregnant at 16",
+      "how to tell my parents i'm pregnant",
+      "pregnant and alone",
+      "should i get an abortion",
+      "pregnant in high school",
+      "my boyfriend doesn't want the baby"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "pregnancy",
+    "image": {
+      "key": "abortion-pregnant-scared",
+      "alt": "A ribbon of blue-green water winds between warm sandstone walls through a desert canyon in soft, hazy light."
+    },
+    "relatedCardIds": [
+      "abortion-is-it-a-sin",
+      "abortion-girlfriend-pregnant"
+    ],
+    "study": {
+      "context": "Sarai gave Hagar, her Egyptian slave, to Abram to have a child for them, a custom found in other ancient texts. Once Hagar was pregnant, Sarai treated her harshly, and she fled into the wilderness. The angel's words in verse 11 are often called the Bible's first birth announcement: a pregnant woman with no power or protection hears her son's name and learns God has heard her misery. The command to go back belonged to her story; it is never a rule to return to someone who hurts you.",
+      "relatedPassages": [
+        {
+          "reference": "Isaiah 41:10",
+          "note": "God tells His people not to be afraid because He is with them, and promises, “I will strengthen” you and help you."
+        },
+        {
+          "reference": "Galatians 6:2",
+          "note": "Paul tells believers to carry “one another's burdens,” so telling a trusted adult isn't weakness; it's how help is meant to work."
+        }
+      ],
+      "reflection": "Who is one safe adult you could tell, even if your voice shakes?",
+      "prayer": "God, I'm scared and I don't know what to do. Hear me like You heard Hagar, and show me the next step.",
+      "citations": [
+        "Genesis 16:1-6",
+        "Genesis 16:7-9"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "abortion-girlfriend-pregnant",
+    "slug": "my-girlfriend-is-pregnant-what-do-i-do",
+    "status": "published",
+    "priority": 80,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "abortion",
+    "tags": [
+      "abortion",
+      "pregnancy",
+      "dating"
+    ],
+    "question": "My girlfriend is pregnant. What do I do?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "1 Corinthians 16:13-14"
+        }
+      ],
+      "fullPassage": "1 Corinthians 16:13-18"
+    },
+    "explanation": "Your stomach drops and you want to run. Don't. Closing a letter to a messy church, Paul said: be brave, be strong, do everything in love. That means: don't ghost, don't panic, don't push her toward abortion or try to control her. Show up, listen, and tell an adult you trust. Then step up as a dad: time, support, money. God loves you both and can lead you through this.",
+    "keywords": [
+      "my girlfriend is pregnant",
+      "got my girlfriend pregnant",
+      "gf pregnant",
+      "pregnancy scare",
+      "girlfriend pregnant what do i do",
+      "i'm going to be a dad",
+      "teen dad",
+      "young father",
+      "girlfriend wants an abortion",
+      "should i pay for an abortion",
+      "how to tell my parents my girlfriend is pregnant",
+      "she's pregnant and i'm scared"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "pregnancy",
+    "image": {
+      "key": "abortion-girlfriend-pregnant",
+      "alt": "A young man in silhouette sits on a grassy hillside with his arms on his knees, facing a rising sun above a sea of clouds."
+    },
+    "relatedCardIds": [
+      "abortion-pregnant-scared",
+      "sex-already"
+    ],
+    "study": {
+      "context": "First Corinthians is a letter Paul wrote in the mid-50s AD to a young church in Corinth that was divided, proud, and confused about sex and relationships. These lines come in his closing instructions. The word behind be brave literally means to act like men, as the KJV renders it, but the Greek Old Testament uses it when Joshua is told to be strong and courageous, and Paul says it to the whole church. Then he adds that everything should be done in love.",
+      "relatedPassages": [
+        {
+          "reference": "Philippians 2:4",
+          "note": "Paul tells believers to look out for others' interests and not only their own, which here means putting what she's facing ahead of what you're afraid of."
+        },
+        {
+          "reference": "Micah 6:8",
+          "note": "God's ask is simple: act justly, “love mercy,” and walk humbly with Him, a solid plan when you have no idea what you're doing."
+        }
+      ],
+      "reflection": "What would showing up for her look like today, even though you're scared?",
+      "prayer": "God, I'm scared and part of me wants to run. Make me brave enough to stay and loving enough to put her first.",
+      "citations": [
+        "Joshua 1:6"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "abuse-was-it-my-fault",
+    "slug": "i-was-sexually-abused-was-it-my-fault",
+    "status": "published",
+    "priority": 91,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "abuse",
+    "tags": [
+      "abuse",
+      "shame",
+      "trauma"
+    ],
+    "question": "I was sexually abused. Was it my fault?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "2 Samuel 13:12-14"
+        }
+      ],
+      "fullPassage": "2 Samuel 13:1-22"
+    },
+    "explanation": "No, it was not your fault. Not what you wore, drank or said, not freezing or not fighting back (both are common, normal responses), and not how long you waited to tell. When Amnon raped his half-sister Tamar, she told him no, but “being stronger than she,” he forced her. The story puts the guilt on him, never on her. When you're ready, tell someone safe.",
+    "keywords": [
+      "was it my fault",
+      "sexual abuse",
+      "sexually abused",
+      "raped",
+      "sexual assault",
+      "sa",
+      "molested",
+      "i froze",
+      "i didn't fight back",
+      "was i asking for it",
+      "abused as a kid",
+      "victim blaming"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "sexual-abuse",
+    "image": {
+      "key": "abuse-was-it-my-fault",
+      "alt": "A wide meadow of small white wildflowers glowing in warm low sunlight, with a soft, hazy treeline on the horizon and no people in sight."
+    },
+    "relatedCardIds": [
+      "abuse-still-pure",
+      "jesus-care-for-me"
+    ],
+    "study": {
+      "context": "2 Samuel 13 is set in King David's household. His son Amnon became obsessed with his half-sister Tamar and, on a friend's advice, faked an illness to get her alone. The narrator records her refusal word for word, then is honest about what came after: Amnon had her thrown out, her brother Absalom told her to keep quiet, and she lived desolate in his house. David was furious but, the text suggests, did nothing. The story doesn't hide how badly she was failed, and it never blames her.",
+      "relatedPassages": [
+        {
+          "reference": "Psalm 9:9",
+          "note": "The psalmist calls God a refuge and stronghold for the oppressed, a safe place in times of trouble for the person who was wronged."
+        },
+        {
+          "reference": "Psalm 10:14",
+          "note": "This psalm describes people who prey on the helpless and assume God will never see (10:11), then answers that He does see trouble and grief, and helps the victim, not the one who did it."
+        }
+      ],
+      "reflection": "What have you blamed yourself for that you would never blame a friend for if it happened to them?",
+      "prayer": "God, I keep blaming myself. Help me believe that what happened was done to me, and that You are not ashamed of me.",
+      "citations": [
+        "2 Samuel 13:1-6",
+        "2 Samuel 13:15-22",
+        "Psalm 10:11"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "abuse-still-pure",
+    "slug": "am-i-still-pure-after-what-was-done-to-me",
+    "status": "published",
+    "priority": 86,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "abuse",
+    "tags": [
+      "abuse",
+      "worth",
+      "healing"
+    ],
+    "question": "Am I still pure after what was done to me?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Mark 5:33-34"
+        }
+      ],
+      "fullPassage": "Mark 5:25-34"
+    },
+    "explanation": "Yes. Purity isn't something someone can steal from you, and what was done to you is not your sin. In Mark 5, a woman the law counted unclean for twelve years, through no fault of her own, touched Jesus and came forward “fearing and trembling.” He didn't recoil. He called her “Daughter.” If anyone taught you you're damaged goods, they were wrong. You are still His.",
+    "keywords": [
+      "am i still pure",
+      "am i still a virgin if i was raped",
+      "damaged goods",
+      "i feel dirty",
+      "purity culture",
+      "still pure after abuse",
+      "sexual abuse",
+      "sexual assault",
+      "sa survivor",
+      "molested as a kid",
+      "does god see me as impure",
+      "feel used"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "sexual-abuse",
+    "image": {
+      "key": "abuse-still-pure",
+      "alt": "Soft sunlight shining through pale, sheer curtains, with the shadows of leafy branches falling gently across the fabric."
+    },
+    "relatedCardIds": [
+      "abuse-was-it-my-fault",
+      "id-how-god-sees-me"
+    ],
+    "study": {
+      "context": "Under the law of Moses, a woman with ongoing bleeding was ritually unclean, and anything she lay or sat on became unclean too (Leviticus 15:25-27). Ritual uncleanness was not the same as sin, but after twelve years of it, and after spending everything she had on doctors, she was likely isolated and ashamed; scholars debate how strictly such rules were kept in Galilee. Instead of Jesus becoming unclean, she was healed, and the word He chose, “Daughter,” claimed her as family in front of the crowd.",
+      "relatedPassages": [
+        {
+          "reference": "Isaiah 61:3",
+          "note": "Ashes were a sign of grief and humiliation, and God promises to trade them for beauty and to give “the oil of joy for mourning.”"
+        },
+        {
+          "reference": "Romans 8:38-39",
+          "note": "Paul names every power he can think of and says none of it can separate you from God's love in Christ, and that includes whatever anyone did to you."
+        }
+      ],
+      "reflection": "Who taught you that what was done to you made you less pure, and does that match how Jesus treated this woman?",
+      "prayer": "Jesus, I've felt dirty because of something I didn't choose. Let me hear You call me Your child, and help me believe it.",
+      "citations": [
+        "Leviticus 15:25-27",
+        "Mark 5:25-32"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "self-harm-does-god-hate-me",
+    "slug": "i-hurt-myself-on-purpose-does-god-hate-me",
+    "status": "published",
+    "priority": 90,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "self-harm",
+    "tags": [
+      "self-harm",
+      "worth",
+      "healing"
+    ],
+    "question": "I hurt myself on purpose. Does God hate me?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Isaiah 42:3"
+        }
+      ],
+      "fullPassage": "Isaiah 42:1-4"
+    },
+    "explanation": "God doesn't hate you, and He isn't disgusted by you. Self-harm is usually a way of coping with pain that feels unbearable, not a bid for attention. Isaiah says God's servant won't break even “a bruised reed”: someone bent and barely holding on. Matthew says that's Jesus. You deserve real help, and it works. Tell one person today. If you're not safe, call or text 988.",
+    "keywords": [
+      "self harm",
+      "sh",
+      "cutting",
+      "hurting myself on purpose",
+      "is self harm a sin",
+      "does god hate me",
+      "does god hate me for self harming",
+      "self injury",
+      "sh relapse",
+      "i cut myself",
+      "christian self harm"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "crisis",
+    "image": {
+      "key": "self-harm-does-god-hate-me",
+      "alt": "Slender wild grass stalks, some bending, still standing tall and glowing in soft backlit sunlight above a patch of purple wildflowers."
+    },
+    "relatedCardIds": [
+      "self-harm-how-to-stop",
+      "jesus-care-for-me"
+    ],
+    "study": {
+      "context": "Isaiah 42:1-4 is the first of several passages scholars call the Servant Songs. God introduces a chosen servant, filled with His Spirit, who will bring justice to the nations without shouting. Who the servant was in Isaiah's day is debated, but Matthew 12:15-21 applies these verses to Jesus after He heals the crowds following Him and tells them not to publicize it. A bruised reed and a smoldering wick were pictures of things nearly finished, the kind people usually throw away.",
+      "relatedPassages": [
+        {
+          "reference": "Luke 15:20",
+          "note": "In Jesus' story, the father sees his son coming from far off and runs to hug and kiss him before the son has said a word of his apology."
+        },
+        {
+          "reference": "Zephaniah 3:17",
+          "note": "After chapters of warnings, Zephaniah ends with a picture of God quieting His people with love and rejoicing over them with singing."
+        }
+      ],
+      "reflection": "What is the pain underneath the urge, and who is one person you could tell about it today?",
+      "prayer": "God, I'm scared You're angry with me. Be gentle with me like You promised, and give me the courage to tell someone today.",
+      "citations": [
+        "Isaiah 42:1-2",
+        "Matthew 12:15-21",
+        "Luke 15:21"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "self-harm-how-to-stop",
+    "slug": "how-do-i-stop-hurting-myself",
+    "status": "published",
+    "priority": 84,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "self-harm",
+    "tags": [
+      "self-harm",
+      "hope",
+      "healing"
+    ],
+    "question": "How do I stop hurting myself?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Psalm 40:1-2"
+        }
+      ],
+      "fullPassage": "Psalm 40:1-17"
+    },
+    "explanation": "Urges to hurt yourself feel endless, but they rise, peak and pass. The psalmist “waited patiently” until God lifted him out of a pit and set his feet on a rock: rescue that took time. Tell someone. Ask for a counselor; a therapy called DBT has good research behind it. Make it harder to act when urges hit. A slip isn't failure. Not safe? Call or text 988.",
+    "keywords": [
+      "how to stop self harming",
+      "stop cutting",
+      "sh urges",
+      "sh relapse",
+      "relapsed",
+      "clean from sh",
+      "sh clean streak",
+      "dbt",
+      "coping skills",
+      "how to stop hurting myself",
+      "self harm help",
+      "urge to cut"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "crisis",
+    "image": {
+      "key": "self-harm-how-to-stop",
+      "alt": "Looking straight up a stand of tall pine trunks to a pale blue sky, with warm sunlight catching the treetops at the center."
+    },
+    "relatedCardIds": [
+      "self-harm-does-god-hate-me",
+      "suicide-thoughts"
+    ],
+    "study": {
+      "context": "Psalm 40's heading ties it to David. It opens as a thank-you song for rescue, then turns in its second half back into a plea for help (40:11-17). The pit and the mud were common Hebrew pictures of being trapped in distress, sometimes near death. The psalmist doesn't say how long he waited, only that God heard him and gave him firm ground to stand on. Rescue and struggle sit side by side in one song, which is honest about how recovery usually goes.",
+      "relatedPassages": [
+        {
+          "reference": "Psalm 145:14",
+          "note": "The psalmist says God holds up everyone who falls and lifts those who are bent low, so a slip is a moment to be lifted, not a final verdict."
+        },
+        {
+          "reference": "2 Corinthians 1:3-4",
+          "note": "Paul calls Him the “God of all comfort” and says that comfort is meant to pass through people, which is why telling someone matters."
+        }
+      ],
+      "reflection": "When an urge hits, what is one thing you could do, or one person you could text, to get through the next few minutes?",
+      "prayer": "God, I want to stop, and I can't do it alone. When the urge comes, hold me steady and help me reach out instead.",
+      "citations": [
+        "Psalm 40:11-17"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "suicide-thoughts",
+    "slug": "sometimes-i-think-about-ending-my-life-is-something-wrong-with-me",
+    "status": "published",
+    "priority": 93,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "suicide",
+    "tags": [
+      "suicide",
+      "hope",
+      "struggle"
+    ],
+    "question": "Sometimes I think about ending my life. Is something wrong with me?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "1 Kings 19:4-5"
+        }
+      ],
+      "fullPassage": "1 Kings 19:1-18"
+    },
+    "explanation": "These thoughts don't make you broken, faithless, or a burden. They're often a sign of pain or depression, which can be treated. The prophet Elijah got so worn out and afraid he asked God to take his life: “It is enough.” God didn't scold him. An angel touched him and fed him. Help works, and people recover. If you're thinking about ending your life now, call or text 988.",
+    "keywords": [
+      "suicide",
+      "suicidal",
+      "suicidal thoughts",
+      "i want to kill myself",
+      "i want to die",
+      "end my life",
+      "i don't want to be here anymore",
+      "kms",
+      "unalive",
+      "is it a sin to have suicidal thoughts",
+      "i feel like a burden",
+      "elijah wanted to die"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "crisis",
+    "image": {
+      "key": "suicide-thoughts",
+      "alt": "A white mug sits on a wooden table in front of a bright window as morning sunlight streams past a small houseplant and across the tabletop."
+    },
+    "relatedCardIds": [
+      "jesus-care-for-me",
+      "id-how-god-sees-me"
+    ],
+    "study": {
+      "context": "This comes right after Elijah's dramatic victory over the prophets of Baal on Mount Carmel. Queen Jezebel vowed to kill him, and he ran south, left his servant behind, and went alone into the wilderness. Twice an angel woke him to eat. Then, at Mount Horeb, God came not in wind, earthquake, or fire but in a “still small voice.” He listened to Elijah's despair, gave him work to do and a companion in Elisha, and told him he was not as alone as he felt.",
+      "relatedPassages": [
+        {
+          "reference": "2 Corinthians 1:8",
+          "note": "Paul admits that in Asia he and his team were crushed beyond their strength, so that they “despaired even of life,” and he told the church instead of hiding it."
+        },
+        {
+          "reference": "Psalm 42:11",
+          "note": "The psalmist talks back to his own despair and keeps pointing himself toward hope in God, even before he feels it."
+        }
+      ],
+      "reflection": "Who is one person you could tell today how heavy things have really been?",
+      "prayer": "God, I'm worn out, and some days I don't want to be here. Come close to me like You did with Elijah, and help me reach out to someone today.",
+      "citations": [
+        "1 Kings 18:38-39",
+        "1 Kings 19:2-3",
+        "1 Kings 19:7-8",
+        "1 Kings 19:11-12",
+        "1 Kings 19:16",
+        "1 Kings 19:18"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "suicide-hell",
+    "slug": "do-people-who-die-by-suicide-go-to-hell",
+    "status": "published",
+    "priority": 88,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "suicide",
+    "tags": [
+      "suicide",
+      "grief",
+      "hope"
+    ],
+    "question": "Do people who die by suicide go to hell?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "John 10:28-29"
+        }
+      ],
+      "fullPassage": "John 10:22-30"
+    },
+    "explanation": "Lost someone to suicide? Maybe you've heard they're beyond hope. Scripture never says that. It records several suicides but never calls suicide unforgivable or ties anyone's destiny to how they died. Jesus said no one can snatch His sheep “out of My hand.” Salvation rests on Him, not a final moment. If you're thinking of ending your life, God wants you here, and help works: call or text 988.",
+    "keywords": [
+      "do people who commit suicide go to hell",
+      "is suicide the unforgivable sin",
+      "is suicide a sin",
+      "suicide and heaven",
+      "lost someone to suicide",
+      "died by suicide",
+      "suicide loss",
+      "will i see them in heaven",
+      "can you be forgiven for suicide",
+      "catholic view on suicide",
+      "my friend died by suicide",
+      "suicide grief"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "crisis",
+    "image": {
+      "key": "suicide-hell",
+      "alt": "Warm, low sunlight glows over a rolling hillside, lighting up the tall green grass in the foreground."
+    },
+    "relatedCardIds": [
+      "suicide-thoughts",
+      "grief-does-god-care"
+    ],
+    "study": {
+      "context": "At the Feast of Dedication, a crowd pressed Jesus to say plainly whether He was the Christ. He answered as a shepherd who knows His sheep and holds them. The Bible records that Saul, Ahithophel, and Judas died by suicide but never ties anyone's eternal fate to how they died. Some churches once refused Christian burial after suicide. The Catholic Catechism calls suicide gravely wrong, yet says anguish can lessen responsibility and that we should not despair of their salvation. Many Protestants stress salvation rests on Christ's finished work.",
+      "relatedPassages": [
+        {
+          "reference": "Mark 3:28-30",
+          "note": "The one sin Jesus called unforgivable was blasphemy against the Holy Spirit, said in response to teachers who claimed His power came from an unclean spirit, and it has nothing to do with suicide."
+        },
+        {
+          "reference": "Romans 8:38-39",
+          "note": "Paul lists everything he can think of, starting with death itself, and says none of it can separate believers from God's love in Christ."
+        }
+      ],
+      "reflection": "What fear about your loved one do you most need to bring to God honestly?",
+      "prayer": "God, I miss them, and I'm afraid for them. I place them in Your hands and trust Your love, which is stronger than death.",
+      "citations": [
+        "John 10:22-24",
+        "John 10:11",
+        "1 Samuel 31:4",
+        "2 Samuel 17:23",
+        "Matthew 27:5"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "eating-disorder-does-god-care",
+    "slug": "ive-been-starving-myself-or-throwing-up-after-i-eat-does-god-care",
+    "status": "published",
+    "priority": 87,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "eating-disorders",
+    "tags": [
+      "eating-disorders",
+      "body",
+      "worth"
+    ],
+    "question": "I've been starving myself or throwing up after I eat. Does God care?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Mark 5:41-43"
+        }
+      ],
+      "fullPassage": "Mark 5:21-43"
+    },
+    "explanation": "Maybe it started as a way to feel in control, and now it controls you. That isn't vanity or weak willpower; it's often an eating disorder, a serious illness. When Jesus raised a twelve-year-old girl from death, He took her hand, then told them to feed her. He cared about her body, and He cares about yours. Recovery is real. Tell someone you trust and see a doctor.",
+    "keywords": [
+      "eating disorder",
+      "anorexia",
+      "bulimia",
+      "starving myself",
+      "throwing up after eating",
+      "purging",
+      "pro ana",
+      "not eating",
+      "ed recovery",
+      "body image",
+      "christian eating disorder",
+      "does god care about my eating disorder"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "eating",
+    "image": {
+      "key": "eating-disorder-does-god-care",
+      "alt": "Warm sunlight falls across a small wooden kitchen table holding a few green apples and a bowl, with two cushioned stools pulled up beside it."
+    },
+    "relatedCardIds": [
+      "eating-disorder-binge",
+      "id-how-god-sees-me"
+    ],
+    "study": {
+      "context": "Mark tells this story in two halves, with the healing of a woman who had bled for twelve years in the middle. Jairus, a synagogue leader, begged Jesus to come to his dying daughter. On the way, word came that she had died, and at the house mourners were already wailing. Jesus took her hand and spoke in Aramaic, which Mark translates for his audience. Many readers see the order to feed her as both proof she was truly alive and a sign of Jesus' practical care.",
+      "relatedPassages": [
+        {
+          "reference": "Matthew 15:32",
+          "note": "Jesus had compassion on a hungry crowd and wouldn't send them home without food, so they wouldn't collapse on the way."
+        },
+        {
+          "reference": "John 21:12",
+          "note": "After rising from the dead, Jesus made breakfast on the shore for His tired, discouraged friends and invited them to eat with Him."
+        }
+      ],
+      "reflection": "Who is one safe person you could tell this week what's really going on with food?",
+      "prayer": "God, I'm tired of fighting this alone. Help me believe You care about my body and my mind, and give me the courage to tell someone.",
+      "citations": [
+        "Mark 5:22-23",
+        "Mark 5:25",
+        "Mark 5:35-40"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "eating-disorder-binge",
+    "slug": "i-binge-eat-and-then-hate-myself-is-that-gluttony",
+    "status": "published",
+    "priority": 79,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "eating-disorders",
+    "tags": [
+      "eating-disorders",
+      "shame",
+      "body"
+    ],
+    "question": "I binge eat and then hate myself. Is that gluttony?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Proverbs 23:20-21"
+        }
+      ],
+      "fullPassage": "Proverbs 23:19-21"
+    },
+    "explanation": "Bingeing and then hating yourself is a brutal cycle, and calling it gluttony often adds shame that feeds it. Proverbs warns about “the drunkard and the glutton,” people living for the next feast. That warning pictures a lifestyle, not a compulsive pattern you feel trapped in, which may be binge eating disorder, a real, treatable condition. Self-hatred won't heal it; help and grace will. Talk to a doctor or counselor.",
+    "keywords": [
+      "binge eating",
+      "binge eating disorder",
+      "is binge eating a sin",
+      "gluttony",
+      "is gluttony a sin",
+      "overeating",
+      "emotional eating",
+      "stress eating",
+      "food addiction",
+      "i hate myself after eating",
+      "eating in secret",
+      "binge and restrict"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "eating",
+    "image": {
+      "key": "eating-disorder-binge",
+      "alt": "A teacup and a white candle in a brass holder sit on a lace-covered table beside a sunlit window with sheer curtains and a hanging oil lamp."
+    },
+    "relatedCardIds": [
+      "eating-disorder-does-god-care",
+      "forgive-myself"
+    ],
+    "study": {
+      "context": "These verses come from a section of Proverbs framed as a father's advice to his son (23:19). He warns against joining heavy drinkers and people who gorge on meat, a life built around the next feast, and says that road ends in poverty and rags. Jesus' critics later threw the same pair of labels at Him. Doctors define binge eating disorder partly by a sense of lost control and deep distress, which is a different picture.",
+      "relatedPassages": [
+        {
+          "reference": "Luke 7:34",
+          "note": "Jesus was labeled a glutton and a friend of sinners for eating and drinking with people others had written off, and He kept pulling up a chair anyway."
+        },
+        {
+          "reference": "Lamentations 3:22-23",
+          "note": "Even in a book of grief, the writer holds on to God's compassion, which is “new every morning,” including the morning after a binge."
+        }
+      ],
+      "reflection": "What's usually going on inside you right before a binge?",
+      "prayer": "God, the shame after a binge is heavy. Thank You that Your mercy is new every morning; help me trade shame for real help.",
+      "citations": [
+        "Proverbs 23:19"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "pills-adderall",
+    "slug": "is-it-wrong-to-take-adderall-to-study",
+    "status": "published",
+    "priority": 86,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "pills",
+    "tags": [
+      "pills",
+      "medication",
+      "rest"
+    ],
+    "question": "Is it wrong to take Adderall to study?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Psalm 127:2"
+        }
+      ],
+      "fullPassage": "Psalm 127:1-5"
+    },
+    "explanation": "Finals week, a friend offers you addy. The Bible never mentions Adderall. Prescribed for ADHD, it's medicine. Without your own prescription it's illegal in the US, so yes, it's wrong, and pills from dealers or online can be fakes with meth or fentanyl. It can also spike heart rate and anxiety. This psalm calls grinding late without God vain; He gives sleep to those He loves. Plan ahead. Sleep.",
+    "keywords": [
+      "adderall",
+      "addy",
+      "study drugs",
+      "taking adderall without a prescription",
+      "is adderall a sin",
+      "adderall for finals",
+      "focus pills",
+      "vyvanse",
+      "ritalin",
+      "stimulants",
+      "borrowing a friend's adderall",
+      "all nighter"
+    ],
+    "interpretation": "modern-application",
+    "care": "drugs",
+    "image": {
+      "key": "pills-adderall",
+      "alt": "A black desk lamp, switched off, stands in silhouette on a windowsill against soft, hazy morning light and blurred bare trees."
+    },
+    "relatedCardIds": [
+      "pills-meds-lack-of-faith",
+      "work-rest"
+    ],
+    "study": {
+      "context": "Psalm 127 is one of the Songs of Ascents (Psalms 120–134), a collection many scholars think pilgrims sang on the way up to Jerusalem for the festivals. Its heading links it to Solomon, the king who built the temple, though scholars debate what the heading means. The first two verses make one point three ways: building a house, guarding a city, and working from early morning until late at night are all wasted effort without the Lord. Sleep is pictured as His gift, not a reward for grinding.",
+      "relatedPassages": [
+        {
+          "reference": "Proverbs 6:6-8",
+          "note": "The ant gathers its food in summer with nobody standing over it, which is the opposite of cramming the night before."
+        },
+        {
+          "reference": "Romans 13:1",
+          "note": "Paul tells believers to be subject to the governing authorities, so drug laws still count even when nobody around you seems to care."
+        }
+      ],
+      "reflection": "What are you actually afraid will happen if you just study and sleep?",
+      "prayer": "God, I'm stressed and behind. Help me do my part, trust You with the rest, and actually get some sleep.",
+      "citations": [
+        "Psalm 127:1"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "pills-xanax",
+    "slug": "is-taking-xanax-a-sin",
+    "status": "published",
+    "priority": 85,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "pills",
+    "tags": [
+      "pills",
+      "anxiety",
+      "medication"
+    ],
+    "question": "Is taking Xanax a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Psalm 94:19"
+        }
+      ],
+      "fullPassage": "Psalm 94:16-23"
+    },
+    "explanation": "A pill that shuts off panic feels like a lifeline. Xanax isn't in the Bible; as prescribed, it's medicine, not sin. Getting high or numb on bars is misuse. Street bars are often fake, some with fentanyl; Xanax plus alcohol or opioids can stop breathing. It's habit-forming; quitting suddenly, prescribed or not, can be dangerous: see a doctor. God's comforts, the psalmist says, “delight my soul.” Bring Him the panic.",
+    "keywords": [
+      "xanax",
+      "xans",
+      "bars",
+      "zannies",
+      "is xanax a sin",
+      "benzos",
+      "alprazolam",
+      "anxiety meds",
+      "panic attack medication",
+      "pressed bars",
+      "klonopin",
+      "taking xanax as a christian"
+    ],
+    "interpretation": "modern-application",
+    "care": "drugs",
+    "image": {
+      "key": "pills-xanax",
+      "alt": "Golden sunlight glows through a sheer curtain and falls in warm streaks across a rumpled bed in a dark bedroom."
+    },
+    "relatedCardIds": [
+      "pills-meds-lack-of-faith",
+      "anx-worry"
+    ],
+    "study": {
+      "context": "Psalm 94 is a cry for justice. The psalmist asks God to act against arrogant people who crush the vulnerable, killing widows, foreigners and orphans while claiming God doesn't see (94:5-7). Midway through, the psalm turns personal: without the Lord's help he would soon have gone down into the silence of death, and when he felt his foot slipping, God's mercy held him up (94:17-18). The Hebrew word NKJV renders “anxieties” in verse 19 suggests restless, troubled thoughts; KJV and WEB simply say “thoughts.”",
+      "relatedPassages": [
+        {
+          "reference": "Psalm 55:22",
+          "note": "David, overwhelmed with fear in this psalm, says to hand your burden to the Lord, who will sustain you."
+        },
+        {
+          "reference": "1 Corinthians 6:12",
+          "note": "Paul refuses to be “brought under the power” of anything, a fair test for whether a medication is helping you or starting to run you."
+        }
+      ],
+      "reflection": "Are you using it the way your doctor intended, and could you tell them exactly how you're using it?",
+      "prayer": "God, You know how loud the anxiety gets. Comfort me in the middle of it, and give me the honesty to get the right help.",
+      "citations": [
+        "Psalm 94:5-7",
+        "Psalm 94:17-18",
+        "Psalm 55:4-5"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "pills-meds-lack-of-faith",
+    "slug": "is-taking-meds-for-depression-or-adhd-a-lack-of-faith",
+    "status": "published",
+    "priority": 88,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "pills",
+    "tags": [
+      "pills",
+      "medication",
+      "healing"
+    ],
+    "question": "Is taking meds for depression or ADHD a lack of faith?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Isaiah 38:21"
+        }
+      ],
+      "fullPassage": "Isaiah 38:1-22"
+    },
+    "explanation": "Maybe someone said that if you really trusted God, you wouldn't need meds. Scripture doesn't teach that. God heard King Hezekiah's prayer and promised him fifteen more years, and Isaiah still prescribed a fig poultice for the boil: “he shall recover.” Depression and ADHD are real medical conditions. Taking medicine uses what God provides; it isn't doubting Him. Keep praying, and never stop or change a med without your doctor.",
+    "keywords": [
+      "antidepressants",
+      "is taking antidepressants a sin",
+      "adhd meds",
+      "depression meds",
+      "lack of faith",
+      "christians and medication",
+      "zoloft",
+      "lexapro",
+      "prozac",
+      "should christians take meds",
+      "mental health meds",
+      "just pray about it"
+    ],
+    "interpretation": "modern-application",
+    "care": "mental-health",
+    "image": {
+      "key": "pills-meds-lack-of-faith",
+      "alt": "Leafy green potted plants stand beside a sheer white curtain in a softly lit room, with the edge of a white bed in the foreground."
+    },
+    "relatedCardIds": [
+      "anx-faith-weak",
+      "pills-xanax"
+    ],
+    "study": {
+      "context": "Around 700 BC, King Hezekiah of Judah fell deathly ill. Isaiah first told him he would die; Hezekiah prayed and wept, and God answered that He had heard and would add fifteen years to his life (38:5). Verses 21–22 read like a footnote placed after Hezekiah's psalm of thanks; the parallel account in 2 Kings 20:7 tells the fig treatment in order. God's promise and what seems to have been an ordinary remedy worked together; the text never treats the figs as a lack of faith.",
+      "relatedPassages": [
+        {
+          "reference": "1 Timothy 5:23",
+          "note": "Paul tells Timothy, who was often sick, to take a little wine for his stomach, a common remedy in that day: practical treatment alongside faith, not permission to self-medicate."
+        },
+        {
+          "reference": "Colossians 4:14",
+          "note": "Paul sends greetings from Luke, “the beloved physician,” a doctor who was with him and is remembered with affection, not suspicion."
+        }
+      ],
+      "reflection": "What would change if you saw your medicine as one of the ways God is caring for you?",
+      "prayer": "God, thank You for doctors and medicine. Heal me in the ways You choose, and free me from shame about needing help.",
+      "citations": [
+        "Isaiah 38:1",
+        "Isaiah 38:5",
+        "Isaiah 38:9",
+        "2 Kings 20:7"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "pills-painkillers",
+    "slug": "i-got-hooked-on-pain-pills-is-there-a-way-out",
+    "status": "published",
+    "priority": 84,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "pills",
+    "tags": [
+      "pills",
+      "addiction",
+      "hope"
+    ],
+    "question": "I got hooked on pain pills. Is there a way out?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Psalm 107:13-14"
+        }
+      ],
+      "fullPassage": "Psalm 107:10-16"
+    },
+    "explanation": "Maybe it began after surgery or with a friend's percs, then stopped being about pain. That doesn't make you a lost cause. In Psalm 107, people in chains cried out, and God brought them “out of darkness and the shadow of death.” Opioid addiction is treatable: buprenorphine and methadone are real treatment, not trading one drug for another. Street pills can hide fentanyl. Tell a doctor this week.",
+    "keywords": [
+      "percs",
+      "oxy",
+      "hooked on painkillers",
+      "pain pill addiction",
+      "opioid addiction",
+      "hydrocodone",
+      "vicodin",
+      "opioid withdrawal",
+      "suboxone",
+      "methadone",
+      "fentanyl",
+      "how to get off pain pills",
+      "fent",
+      "lean",
+      "codeine",
+      "purple drank"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "drugs",
+    "image": {
+      "key": "pills-painkillers",
+      "alt": "Layers of morning mist fill a wooded valley of rolling hills beneath a soft peach and orange sunrise sky."
+    },
+    "relatedCardIds": [
+      "habits-keep-doing",
+      "pills-meds-lack-of-faith"
+    ],
+    "study": {
+      "context": "Psalm 107 opens the fifth and final book of the Psalms. It calls the people God gathered home to give thanks, then tells four short rescue stories: lost wanderers, prisoners in chains, the sick, and sailors in a storm. Each time they cry out to the LORD in their trouble and He saves them. The prisoners had rebelled against God's words (107:11), yet He still broke their chains. The psalm is honest that some trouble is self-made, and that rescue is still offered.",
+      "relatedPassages": [
+        {
+          "reference": "Lamentations 3:55-57",
+          "note": "From the bottom of a pit, the writer of Lamentations called on God's name, and God came near and told him not to be afraid."
+        },
+        {
+          "reference": "James 5:16",
+          "note": "James ties confessing to one another with healing, which is why telling one person the truth is often where recovery starts."
+        }
+      ],
+      "reflection": "Who is one person you could tell the whole truth to this week, including how much you're really taking?",
+      "prayer": "God, I'm stuck in something I never planned to fall into. Break these chains, and help me say yes to the help You put in front of me.",
+      "citations": [
+        "Psalm 107:1-3",
+        "Psalm 107:4-9",
+        "Psalm 107:11",
+        "Psalm 107:17-22",
+        "Psalm 107:23-32"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "drugs-psychedelics",
+    "slug": "is-doing-shrooms-or-acid-a-sin",
+    "status": "published",
+    "priority": 82,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "drugs",
+    "tags": [
+      "drugs",
+      "wisdom",
+      "freedom"
+    ],
+    "question": "Is doing shrooms or acid a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "1 Peter 5:8"
+        }
+      ],
+      "fullPassage": "1 Peter 5:6-11"
+    },
+    "explanation": "Some say shrooms opened their mind, even brought them closer to God. No verse mentions psychedelics. But Peter tells believers to “be sober”: clear-headed and alert, and tripping for fun does the opposite for hours. Both are federally illegal outside research or approved treatment, even where a few states allow supervised psilocybin, and both can trigger psychosis in some people. If you want God, He's closer than any trip.",
+    "keywords": [
+      "is doing shrooms a sin",
+      "is acid a sin",
+      "shrooms",
+      "magic mushrooms",
+      "mushroom gummies",
+      "acid",
+      "lsd",
+      "tripping",
+      "psychedelics",
+      "microdosing",
+      "psilocybin",
+      "dmt"
+    ],
+    "interpretation": "modern-application",
+    "care": "drugs",
+    "image": {
+      "key": "drugs-psychedelics",
+      "alt": "Pale granite boulders rise from clear turquoise lake water so transparent that the submerged stones show on the bottom, with snowy mountains across the lake under a bright blue sky."
+    },
+    "relatedCardIds": [
+      "habits-weed",
+      "drugs-party"
+    ],
+    "study": {
+      "context": "First Peter was written to scattered believers in what is now Turkey who faced suspicion from their neighbors; tradition credits the apostle, though some scholars think a follower wrote it in his name. The Greek word behind “be sober” first meant not drunk, then clear-headed and self-controlled, and here Peter means staying alert to spiritual danger amid suffering (5:9). People also cite sorcery in Galatians 5:20, from pharmakeia, but there it meant magic and potions, not drug use as such.",
+      "relatedPassages": [
+        {
+          "reference": "Acts 17:27",
+          "note": "Paul tells curious philosophers in Athens that God wants to be found and is not far from any of us, no altered state required."
+        },
+        {
+          "reference": "Romans 12:2",
+          "note": "The deep change people hope a trip will bring, Paul says, comes as God transforms you “by the renewing of your mind.”"
+        }
+      ],
+      "reflection": "What are you actually hoping a trip would give you: escape, healing, insight, or God?",
+      "prayer": "God, I want to be fully awake to You. Meet me with a clear head, and show me what I'm really looking for.",
+      "citations": [
+        "1 Peter 5:9",
+        "Galatians 5:20"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "drugs-party",
+    "slug": "coke-molly-pills-at-parties-is-it-really-that-bad",
+    "status": "published",
+    "priority": 83,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "drugs",
+    "tags": [
+      "drugs",
+      "self-control",
+      "friendship"
+    ],
+    "question": "Coke, molly, pills at parties. Is it really that bad?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "1 Peter 4:3-4"
+        }
+      ],
+      "fullPassage": "1 Peter 4:1-6"
+    },
+    "explanation": "Feels like everyone's doing it, and you don't want to be the weird one. Peter's readers knew: when they quit the binges and wild parties, old friends trashed them. Getting high at parties is that same old life, and now it can kill: fentanyl turns up in coke and fake pills. Already in deep? There's grace and real help. If a friend won't wake up, call 911 and stay.",
+    "keywords": [
+      "coke",
+      "cocaine",
+      "molly",
+      "mdma",
+      "overdose",
+      "rolling",
+      "party drugs",
+      "pressed pills",
+      "fentanyl",
+      "narcan",
+      "is doing coke a sin",
+      "everyone at the party is doing it"
+    ],
+    "interpretation": "modern-application",
+    "care": "drugs",
+    "image": {
+      "key": "drugs-party",
+      "alt": "Out-of-focus street and car lights blur into soft orange, white and red circles along a dark city street under a deep blue night sky."
+    },
+    "relatedCardIds": [
+      "drink-wasted",
+      "drugs-psychedelics"
+    ],
+    "study": {
+      "context": "Many of Peter's first readers, judging by this passage, were converts from the pagan religions around them. His list pictures the life they had left: drunken binges, rowdy parties and drinking sessions, often tied to idol worship. When they stopped joining in, their old circle found it bizarre and spoke badly of them. Peter doesn't tell them to sneer back. He reminds them that everyone will answer to God (4:5), and that the rest of life is for God's will (4:2).",
+      "relatedPassages": [
+        {
+          "reference": "Luke 10:33-34",
+          "note": "In Jesus' story, the Samaritan didn't walk past a man left half dead but stopped and “took care of him”; today overdose Good Samaritan laws, which vary by state, give people who call 911 some legal protection."
+        },
+        {
+          "reference": "Proverbs 13:20",
+          "note": "Who you party with shapes who you become: walk with wise people and you grow wise, while the companions of fools get hurt."
+        }
+      ],
+      "reflection": "If you said no at the next party, who would still be your friend on Monday?",
+      "prayer": "God, give me the guts to say no, and the love to stay with a friend who's in trouble.",
+      "citations": [
+        "1 Peter 4:2",
+        "1 Peter 4:5",
+        "Luke 10:30-32"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "drugs-gas-station",
+    "slug": "is-gas-station-kratom-or-7-oh-actually-okay",
+    "status": "published",
+    "priority": 76,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "drugs",
+    "tags": [
+      "drugs",
+      "wisdom",
+      "addiction"
+    ],
+    "question": "Is gas station kratom or 7-OH actually okay?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Proverbs 14:12"
+        }
+      ],
+      "fullPassage": "Proverbs 14:12-16"
+    },
+    "explanation": "Kratom, 7-OH, delta-8, tianeptine, whippets: it's by the register, so it must be fine. Scripture never names them, but Proverbs warns a way can look right and still end in death. Store-bought doesn't mean safe or even legal; some are banned in several states. The FDA has warned about all five. Some are addictive, and nitrous can damage nerves. Hooked? That isn't weak character. See a doctor about quitting safely.",
+    "keywords": [
+      "kratom",
+      "kratom shots",
+      "7oh",
+      "delta 8",
+      "tianeptine",
+      "gas station heroin",
+      "whippets",
+      "galaxy gas",
+      "nitrous",
+      "smoke shop",
+      "is kratom safe",
+      "is kratom a sin"
+    ],
+    "interpretation": "modern-application",
+    "care": "drugs",
+    "image": {
+      "key": "drugs-gas-station",
+      "alt": "A small roadside gas station canopy glows white under a deep blue dusk sky, seen across an empty parking lot with no one around."
+    },
+    "relatedCardIds": [
+      "drugs-party",
+      "nic-vaping"
+    ],
+    "study": {
+      "context": "Proverbs gathers short sayings, many credited to Solomon, meant to train young people to see where a path leads before they take it. This one mattered enough to appear twice (16:25). Its neighbors sharpen the point: the simple believe whatever they're told, while the prudent think about their steps (14:15), and the wise are cautious while fools charge ahead (14:16). The warning isn't to fear everything, but to ask where a road ends before trusting how it looks.",
+      "relatedPassages": [
+        {
+          "reference": "Proverbs 22:3",
+          "note": "A prudent person sees danger coming and steps aside, instead of assuming something is safe because a store sells it."
+        },
+        {
+          "reference": "Romans 6:16",
+          "note": "Paul is talking about sin, but his point fits: you end up serving whatever you keep giving yourself to, which is how a harmless-looking shot or pen becomes something you need every day."
+        }
+      ],
+      "reflection": "If this came in an unlabeled bag instead of a bright package, would you still take it?",
+      "prayer": "God, give me wisdom to see where this road goes, and the courage to ask for help if I'm already on it.",
+      "citations": [
+        "Proverbs 16:25",
+        "Proverbs 14:15-16"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "tattoos-sin",
+    "slug": "is-getting-a-tattoo-a-sin",
+    "status": "published",
+    "priority": 80,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "tattoos",
+    "tags": [
+      "tattoos",
+      "body",
+      "freedom"
+    ],
+    "question": "Is getting a tattoo a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Leviticus 19:28"
+        }
+      ],
+      "fullPassage": "Leviticus 19:26-31"
+    },
+    "explanation": "It's the verse everyone quotes: no “cuttings in your flesh for the dead,” no marks on your skin. God gave it to ancient Israel among bans on pagan religious practices. Christians differ: many see it as part of the law that set Israel apart, fulfilled in Christ; others see a lasting principle. Nearly all agree motive and message matter. Under 18? Most states need a parent's consent; some ban it.",
+    "keywords": [
+      "is getting a tattoo a sin",
+      "tattoo",
+      "can christians get tattoos",
+      "leviticus 19:28",
+      "tattoos in the bible",
+      "christian tattoos",
+      "first tattoo",
+      "cross tattoo",
+      "ink",
+      "is it a sin to get a tattoo as a christian",
+      "does god care about tattoos",
+      "memorial tattoo"
+    ],
+    "interpretation": "disputed-interpretation",
+    "image": {
+      "key": "tattoos-sin",
+      "alt": "A man in an orange short-sleeved shirt, cropped below the face, stands in warm sunlight beside a white window frame, showing a gray floral and bird tattoo sleeve down his forearm."
+    },
+    "relatedCardIds": [
+      "family-honor-parents",
+      "id-how-god-sees-me"
+    ],
+    "study": {
+      "context": "Leviticus 19 is a long run of laws for Israel, from loving your neighbor as yourself (19:18) to not wearing mixed fabrics (19:19). This verse and its neighbors target practices linked to the religions around Israel: divination (19:26), certain ways of cutting hair and beards (19:27), cutting the body in mourning for the dead, and consulting mediums (19:31). The Hebrew word often translated tattoo appears only here, and its exact meaning is uncertain. Many scholars think the concern was marking the body for pagan rites.",
+      "relatedPassages": [
+        {
+          "reference": "Deuteronomy 14:1",
+          "note": "Moses repeats the ban on cutting yourselves for the dead and roots it in identity: Israel belonged to the LORD as His children."
+        },
+        {
+          "reference": "Romans 14:5",
+          "note": "Paul is talking about holy days and food, but his approach fits disputed questions: be settled in your own conscience, and don't judge believers who land differently."
+        }
+      ],
+      "reflection": "If you knew it would last forever, what would you want this tattoo to say?",
+      "prayer": "God, I want my body and my choices to honor You. Give me wisdom about what lasts, and peace about what doesn't matter.",
+      "citations": [
+        "Leviticus 19:18",
+        "Leviticus 19:19",
+        "Leviticus 19:26-27",
+        "Leviticus 19:31"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "porn-onlyfans",
+    "slug": "is-selling-content-on-onlyfans-a-sin-if-i-need-the-money",
+    "status": "published",
+    "priority": 78,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "porn",
+    "tags": [
+      "porn",
+      "money",
+      "body"
+    ],
+    "question": "Is selling content on OnlyFans a sin if I need the money?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Proverbs 30:8-9"
+        }
+      ],
+      "fullPassage": "Proverbs 30:7-9"
+    },
+    "explanation": "Rent's due, and it looks like easy money. A prayer in Proverbs asks for “neither poverty nor riches,” because being broke can push you toward things you'd never do. The Bible never mentions OnlyFans, but selling sexual content falls under what it calls sexual immorality, need or not. Screenshots last forever. Under 18? Anyone paying is exploiting you; tell a trusted adult. There's grace, and churches often help with rent.",
+    "keywords": [
+      "onlyfans",
+      "is onlyfans a sin",
+      "starting an onlyfans",
+      "selling content",
+      "selling pics",
+      "spicy content",
+      "fansly",
+      "link in bio",
+      "is sex work a sin",
+      "making money off my body",
+      "need money fast",
+      "christian onlyfans"
+    ],
+    "interpretation": "modern-application",
+    "care": "exploitation",
+    "image": {
+      "key": "porn-onlyfans",
+      "alt": "An empty two-lane desert road with a double yellow center line runs between red sandstone rocks toward a gray mountain peak under a clear evening sky."
+    },
+    "relatedCardIds": [
+      "porn-really-that-bad",
+      "nudes-sending"
+    ],
+    "study": {
+      "context": "Proverbs 30 collects the sayings of Agur, son of Jakeh, a wise man we know nothing else about (30:1). His prayer asks God for two things: keep lies far from me, and give me neither poverty nor riches. He knew both extremes are dangerous: plenty can make you forget God, and desperation can push you to steal and dishonor His name. It's an honest prayer from someone who treated money pressure as a real spiritual danger, not a weakness to hide.",
+      "relatedPassages": [
+        {
+          "reference": "1 Corinthians 6:19-20",
+          "note": "Writing to a city where paying for sex was common, Paul tells believers to “glorify God in your body,” because Christ paid for them at great cost and their bodies aren't for sale."
+        },
+        {
+          "reference": "Matthew 1:5",
+          "note": "Matthew names Rahab, traditionally identified with the prostitute of Jericho in Joshua 2, in Jesus' family line: her past didn't get the last word."
+        }
+      ],
+      "reflection": "If the money pressure disappeared tomorrow, would you still want to do this?",
+      "prayer": "God, You know exactly what I owe and what I need. Show me another way, and give me the courage to ask for help.",
+      "citations": [
+        "Proverbs 30:1",
+        "Proverbs 30:7",
+        "1 Corinthians 6:15-16",
+        "Joshua 2:1"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "thoughts-unforgivable-sin",
+    "slug": "have-i-committed-the-unforgivable-sin",
+    "status": "published",
+    "priority": 87,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "intrusive-thoughts",
+    "tags": [
+      "intrusive-thoughts",
+      "fear",
+      "grace"
+    ],
+    "question": "Have I committed the unforgivable sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Mark 3:28-29"
+        }
+      ],
+      "fullPassage": "Mark 3:20-30"
+    },
+    "explanation": "If you're scared you've committed it, that fear is a good sign you haven't. Jesus said this to religious leaders who saw God's Spirit free people through Him and called it Satan's work. Right there, He said “all sins” can be forgiven. A heart turned against God doesn't lose sleep over offending Him. If the fear keeps looping, tell a counselor: it could be OCD, which is treatable.",
+    "keywords": [
+      "unforgivable sin",
+      "unpardonable sin",
+      "blasphemy against the holy spirit",
+      "did i blaspheme the holy spirit",
+      "have i committed the unforgivable sin",
+      "is it too late for me",
+      "can god still forgive me",
+      "am i going to hell",
+      "religious ocd",
+      "scrupulosity",
+      "ocd",
+      "intrusive thoughts about god"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "mental-health",
+    "image": {
+      "key": "thoughts-unforgivable-sin",
+      "alt": "Warm morning sunlight streams through tall glass doors into a quiet dining room, lighting a wooden table and chairs."
+    },
+    "relatedCardIds": [
+      "thoughts-intrusive",
+      "heaven-how-sure"
+    ],
+    "study": {
+      "context": "Even people close to Jesus thought He had lost His mind, and scribes from Jerusalem claimed He drove out demons by Beelzebub, the ruler of demons (3:21-22). Jesus pointed out that Satan wouldn't fight against himself. Then came the warning, and Mark explains why He gave it: they said He had an unclean spirit (3:30). They were calling the Holy Spirit's work evil. Interpreters describe this sin in different ways, but most see a settled, hardened rejection of God, not a passing thought or a fear.",
+      "relatedPassages": [
+        {
+          "reference": "Matthew 12:31-32",
+          "note": "Matthew's version adds that even speaking against Jesus Himself can be forgiven, which shows how far forgiveness reaches."
+        },
+        {
+          "reference": "1 John 3:19-20",
+          "note": "When your own heart keeps accusing you, John says “God is greater than our heart,” and He knows the whole truth about you."
+        }
+      ],
+      "reflection": "What would change if you took Jesus at His word that all sins can be forgiven, even when the fear says otherwise?",
+      "prayer": "Jesus, I'm scared I've gone too far. I'm coming to You anyway; help me trust that You won't turn me away.",
+      "citations": [
+        "Mark 3:21-22",
+        "Mark 3:23-26",
+        "Mark 3:30"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "thoughts-intrusive",
+    "slug": "i-keep-getting-horrible-thoughts-i-dont-want-am-i-evil",
+    "status": "published",
+    "priority": 84,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "intrusive-thoughts",
+    "tags": [
+      "intrusive-thoughts",
+      "fear",
+      "overthinking"
+    ],
+    "question": "I keep getting horrible thoughts I don't want. Am I evil?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Psalm 139:2-4"
+        }
+      ],
+      "fullPassage": "Psalm 139:1-12"
+    },
+    "explanation": "A horrible thought you don't want doesn't make you evil. Almost everyone gets them, and they often hit what you care about most. David says God understands his thoughts from far off; nothing in your head shocks Him. If you're stuck checking or seeking reassurance, that may be OCD; ask a counselor about ERP therapy. If you want to die or aren't sure you're safe, call or text 988.",
+    "keywords": [
+      "intrusive thoughts",
+      "unwanted thoughts",
+      "horrible thoughts",
+      "am i a bad person",
+      "am i evil",
+      "bad thoughts about god",
+      "ocd",
+      "pure o",
+      "harm ocd",
+      "scary thoughts i don't want",
+      "erp therapy",
+      "intrusive thoughts christian"
+    ],
+    "interpretation": "sensitive-personal",
+    "care": "mental-health",
+    "image": {
+      "key": "thoughts-intrusive",
+      "alt": "Morning sunlight breaks through mist at the far end of an empty road lined with tall pines and golden autumn trees."
+    },
+    "relatedCardIds": [
+      "thoughts-unforgivable-sin",
+      "anx-overthinking"
+    ],
+    "study": {
+      "context": "Psalm 139, headed as a psalm of David, opens with God searching and knowing him completely: when he sits and rises, where he goes, what he will say before he says it (139:1-4). Even darkness can't hide him from God (139:11-12). David doesn't treat being fully known as a threat. He calls it too wonderful to grasp (139:6), and the psalm ends with David asking God, not himself, to do the searching (139:23-24).",
+      "relatedPassages": [
+        {
+          "reference": "Psalm 62:8",
+          "note": "David tells people to pour out their hearts before God, which includes the thoughts you're scared to say out loud."
+        },
+        {
+          "reference": "Romans 8:1",
+          "note": "For anyone who belongs to Jesus there is “no condemnation,” and that verdict doesn't flip every time a scary thought shows up."
+        }
+      ],
+      "reflection": "What if the fact that this thought horrifies you says more about what you love than about who you are?",
+      "prayer": "God, You already know every thought I have, even the ones that scare me. Hold me steady, and lead me to the help I need.",
+      "citations": [
+        "Psalm 139:1-4",
+        "Psalm 139:6",
+        "Psalm 139:11-12",
+        "Psalm 139:23-24"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "occult-horoscopes",
+    "slug": "is-reading-my-horoscope-or-tarot-a-sin",
+    "status": "published",
+    "priority": 81,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "occult",
+    "tags": [
+      "occult",
+      "guidance",
+      "trust"
+    ],
+    "question": "Is reading my horoscope or tarot a sin?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Isaiah 47:13-14"
+        }
+      ],
+      "fullPassage": "Isaiah 47:8-15"
+    },
+    "explanation": "Maybe you check your sign for fun or comfort when the future feels shaky. Tarot isn't in the Bible, but Scripture keeps warning against seeking guidance from stars, omens or spirits. Isaiah mocks Babylon's “astrologers, the stargazers,” who couldn't save the city. Historic Christian teaching rejects horoscopes and tarot as divination, though some Christians see a casual glance as harmless. When the future scares you, bring it to God.",
+    "keywords": [
+      "is astrology a sin",
+      "horoscope",
+      "zodiac",
+      "zodiac signs",
+      "birth chart",
+      "tarot",
+      "tarot cards",
+      "is tarot a sin",
+      "what's my sign",
+      "daily horoscope",
+      "mercury retrograde",
+      "can christians read horoscopes"
+    ],
+    "interpretation": "modern-application",
+    "image": {
+      "key": "occult-horoscopes",
+      "alt": "The Milky Way stretches across a star-filled night sky above a dark mountain ridge."
+    },
+    "relatedCardIds": [
+      "occult-ouija-spells",
+      "anx-future"
+    ],
+    "study": {
+      "context": "Isaiah 47 is a taunt song over Babylon, pictured as a proud queen forced off her throne into the dust (47:1, 7). Babylon was famous for reading the sky for omens, and the twelve-sign zodiac traces back to Babylonian astronomers. God says sudden disaster is coming and her sorceries won't stop it (47:9-12); her stargazers can't even save themselves. Scholars debate whether these chapters come from Isaiah himself or from a later prophet during the exile, but the point stands either way.",
+      "relatedPassages": [
+        {
+          "reference": "Jeremiah 10:2",
+          "note": "God told His people not to learn the ways of the surrounding nations or be rattled by signs in the sky the way those nations were."
+        },
+        {
+          "reference": "James 4:14-15",
+          "note": "James reminds us that no one knows what tomorrow holds, so we plan humbly and leave the future in the Lord's hands."
+        }
+      ],
+      "reflection": "What are you really hoping a horoscope or tarot reading will tell you?",
+      "prayer": "God, not knowing what's coming scares me. Teach me to trust You with my future instead of the stars or the cards.",
+      "citations": [
+        "Isaiah 47:1",
+        "Isaiah 47:7",
+        "Isaiah 47:9-12"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    }
+  },
+  {
+    "id": "occult-ouija-spells",
+    "slug": "are-ouija-boards-and-spells-just-harmless-fun",
+    "status": "published",
+    "priority": 76,
+    "primaryCategory": "too-afraid-to-ask",
+    "primaryTopic": "occult",
+    "tags": [
+      "occult",
+      "fear",
+      "freedom"
+    ],
+    "question": "Are Ouija boards and spells just harmless fun?",
+    "scripture": {
+      "passages": [
+        {
+          "reference": "Acts 19:18-19"
+        }
+      ],
+      "fullPassage": "Acts 19:11-20"
+    },
+    "explanation": "It feels like a game: a Ouija board at a sleepover, a love spell from WitchTok. The Bible never mentions Ouija boards, but it treats the spiritual world as real and tells God's people not to dabble in it. In Ephesus, new believers “brought their books together and burned them” in public. You don't need to be scared: Jesus is stronger. Toss the stuff and talk to Him.",
+    "keywords": [
+      "ouija board",
+      "is ouija a sin",
+      "witchtok",
+      "love spell",
+      "spells",
+      "witchcraft",
+      "is witchcraft real",
+      "seance",
+      "talking to the dead",
+      "ouija at a sleepover",
+      "wicca",
+      "is the occult real"
+    ],
+    "interpretation": "modern-application",
+    "image": {
+      "key": "occult-ouija-spells",
+      "alt": "A campfire inside a ring of stones sends bright sparks rising into the blue dusk of a bare winter forest."
+    },
+    "relatedCardIds": [
+      "occult-horoscopes"
+    ],
+    "study": {
+      "context": "Ephesus, a major port city in what is now western Turkey, was known across the Roman world for magic; written charms were even nicknamed Ephesian letters. Luke tells how seven sons of Sceva tried using Jesus' name like a spell and were overpowered (19:13-16). Word spread across the city (19:17), and many believers came forward about their own practices. The scrolls they burned were worth fifty thousand silver coins, probably drachmas, each roughly a day's wage: a fortune, given up on purpose.",
+      "relatedPassages": [
+        {
+          "reference": "1 John 4:4",
+          "note": "John tells believers that the One living in them is greater than the one who is in the world, so you can say no to this without fear."
+        },
+        {
+          "reference": "Deuteronomy 18:10-11",
+          "note": "Moses lists casting spells, consulting mediums, and calling up the dead among the practices God's people were told to leave behind."
+        }
+      ],
+      "reflection": "What is the board or the spell promising you that you could bring to God instead?",
+      "prayer": "Jesus, I don't want to play around with anything that isn't from You. Thank You that I'm safe with You.",
+      "citations": [
+        "Acts 19:13-16",
+        "Acts 19:17"
+      ]
+    },
+    "editorial": {
+      "version": 1,
+      "createdBy": "Prototype seed library",
+      "reviewer": null,
+      "theologicalReview": "pending",
+      "publishedAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
     }
   }
 ]

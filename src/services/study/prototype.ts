@@ -1,7 +1,7 @@
 import { passageText, scriptureReference, scriptureText } from '@/content/repository';
 import type { Card } from '@/content/types';
 
-import { abuseMessage, careNote, crisisMessage, detectRisk } from './safety';
+import { careNote, detectRisk, riskMessage } from './safety';
 import type { StudyBlock, StudyInput, StudyProvider } from './types';
 
 /**
@@ -14,8 +14,7 @@ export const prototypeStudyProvider: StudyProvider = {
     await new Promise((r) => setTimeout(r, 650));
 
     const risk = detectRisk(input.text);
-    if (risk === 'crisis') return [{ type: 'care', text: crisisMessage() }];
-    if (risk === 'abuse') return [{ type: 'care', text: abuseMessage() }];
+    if (risk) return [{ type: 'care', text: riskMessage(risk) }];
 
     const study = card.study;
     const translation = input.translation;
