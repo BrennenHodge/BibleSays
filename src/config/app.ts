@@ -60,7 +60,7 @@ export const appConfig = {
 
   share: {
     /** Public origin used to build deep links when sharing. */
-    webOrigin: 'https://biblesays.brennen-d06.workers.dev',
+    webOrigin: 'https://bible.dbvantage.com',
   },
 
   care: {

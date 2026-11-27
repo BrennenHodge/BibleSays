@@ -6,7 +6,7 @@ A mobile-first, vertically swiped feed of real-life questions answered through S
 
 > **Status: Phase 1 prototype.** The visual experience and core flows are complete with 95 published cards across 11 categories and 41 primary topics, including **Too Afraid to Ask** (porn, masturbation, sex, nudes, LGBTQ, abortion, abuse, weed, nicotine, drinking, pills, drugs, steroids, gambling, self-harm, suicide, eating disorders, intrusive thoughts, occult, tattoos, cussing). Scripture text is verified; theological review of the explanations is still **pending** (see [Before launch](#before-launch)).
 >
-> **Live preview:** https://biblesays.brennen-d06.workers.dev
+> **Live preview:** https://bible.dbvantage.com
 
 ## Run it
 
@@ -28,7 +28,7 @@ npm run content:check
 
 ## Deploy and test builds
 
-- **Web (Cloudflare Workers static assets):** `npm run deploy` exports the web build to `dist/` and runs `wrangler deploy` (config in `wrangler.jsonc`). Unknown paths serve `index.html`, so deep links like `/card/<slug>` and `/topic/<id>` work.
+- **Web (Cloudflare Workers static assets):** `npm run deploy` exports the web build to `dist/` and runs `wrangler deploy` (config in `wrangler.jsonc`). It serves at bible.dbvantage.com through a `custom_domain` route, and wrangler manages that DNS record and certificate. The old https://biblesays.brennen-d06.workers.dev address still serves the same build. Unknown paths serve `index.html`, so deep links like `/card/<slug>` and `/topic/<id>` work.
 - **Installable web app (PWA):** `npm run build:web` runs `scripts/pwa.mjs` after the Expo export. It adds a prefetch link for every screen's JS chunk, then runs the shared `modern-website` `pwa.py` (found in `~/.claude/skills/modern-website/scripts/`; set `PWA_PY` to override) to write the manifest, an offline service worker, `_headers`, and the head tags. Pages load network-first, so readers always get the latest deploy, and the whole app (every card and its verified text) still opens offline. Unsplash photos need a connection. Icons in `public/icons` and the favicon come from `python scripts/make-app-mark.py`; rerun it if the app is renamed. Profile (and the desktop side panel) show **Install Selah** only when the browser can install. The button is hidden on iOS Safari, where readers use Share → Add to Home Screen, and inside the installed app.
 - **Android test APK (EAS Build):** `npx eas-cli@latest build -p android --profile preview`. The `preview` profile in `eas.json` produces an installable APK; the build page links the download. Project: `@brennenhodge/bible-discovery`, package `com.dbvantage.biblesays`.
 - On Windows PowerShell, if `npx` is blocked by the script execution policy, use `npx.cmd`.

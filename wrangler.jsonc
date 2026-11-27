@@ -5,6 +5,10 @@
   "name": "biblesays",
   "account_id": "d06c70a0b6279642a6243926161f574b",
   "compatibility_date": "2026-10-01",
+  // Public address. Wrangler creates the DNS record and certificate for a custom domain.
+  "routes": [{ "pattern": "bible.dbvantage.com", "custom_domain": true }],
+  // Keep the old workers.dev address serving, so earlier links and installs keep working.
+  "workers_dev": true,
   "assets": {
     "directory": "./dist",
     // Expo Router web output is a single-page app: unknown paths (deep links) serve index.html.
